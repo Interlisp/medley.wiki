@@ -13,7 +13,7 @@ The web site is probably the hardest to modify, but it's the entry point for man
 README files should explain what is there in terms of files and so forth. 
 The repo Issues and Discussions are more threaded (and more accessible) than email to mailing lists.
 
-So what goes here in the Wiki? 
+## So what goes here in the Wiki? 
 1. The History and Timeline
 2. The Objectives (want to ask the community to add their background and interest, a virtual guest book) 
 3. Getting it up and running walkthroughs:
