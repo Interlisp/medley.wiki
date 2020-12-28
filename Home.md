@@ -19,3 +19,4 @@ The repo Issues and Discussions are more threaded (and more accessible) than ema
 3. Getting it up and running walkthroughs:
 
 * [Maiko/Medley on Windows 10 with WSL2](https://github.com/Interlisp/medley/wiki/Maiko-Medley-on-Windows-10-with-WSL2-workaround)
+* [Maiko/Medley on Raspi4 workaround)(https://github.com/Interlisp/medley/wiki/Maiko-Medley-on-Raspi4-workaround)
