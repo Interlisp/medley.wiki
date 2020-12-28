@@ -20,3 +20,4 @@ The repo Issues and Discussions are more threaded (and more accessible) than ema
 
 * [Maiko/Medley on Windows 10 with WSL2](https://github.com/Interlisp/medley/wiki/Maiko-Medley-on-Windows-10-with-WSL2-workaround)
 * [Maiko/Medley on Raspi4 workaround](https://github.com/Interlisp/medley/wiki/Maiko-Medley-on-Raspi4-workaround)
+* [Maiko/Medley on Apple M1 Mac](https://github.com/Interlisp/medley/wiki/Maiko-Medley-on-M1-apple-mac)
