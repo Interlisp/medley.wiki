@@ -14,3 +14,5 @@ README files should explain what is there in terms of files and so forth.
 The repo Issues and Discussions are more threaded (and more accessible) than email to mailing lists.
 
 So what goes here in the Wiki? (a) The History and Timeline (b) The Objectives (want to ask the community to add their background and interest, a virtual guest book) (c) Getting it up and running walkthroughs.
+
+* [Maiko/Medley on Windows 10 with WSL2](https://github.com/Interlisp/medley/wiki/Maiko-Medley-on-Windows-10-with-WSL2-workaround)
