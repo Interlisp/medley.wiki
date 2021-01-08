@@ -5,7 +5,7 @@ There are lots of ways you can find out more and communicate with others:
 
 * Web site [https://interlisp.org](https://interlisp.org)
 * README files in the Interlisp repositories
-* The Medley repository [Issues](https://github.com/Interlisp/medley/issues)and [Discussions](https://github.com/Interlisp/medley/discussions)
+* The Medley repository [Issues](https://github.com/Interlisp/medley/issues) and [Discussions](https://github.com/Interlisp/medley/discussions)
 * Two mailing lists with archives: [interlisp](https://groups.google.com/g/interlisp) and [lispcore](https://groups.google.com/g/lispcore).
 * Some files that were being managed via Google docs 
 * * [The History Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing)
