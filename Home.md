@@ -8,8 +8,9 @@ There are lots of ways you can find out more and communicate with others:
 * The Medley repository [Issues](https://github.com/Interlisp/medley/issues)and [Discussions](https://github.com/Interlisp/medley/discussions)
 * Two mailing lists with archives: [interlisp](https://groups.google.com/g/interlisp) and [lispcore](https://groups.google.com/g/lispcore).
 * Some files that were being managed via Google docs 
-** [The History Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing)
-** [Medley Project Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit?usp=sharing)
+* * [The History Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing)
+* * [Medley Project Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit?usp=sharing)
+* * [Demo Plans](https://docs.google.com/document/d/1KSUBV95fKZr24Wj7c3SP5AaJ4wVoGROLwStoknIQl3w/edit?usp=sharing)
 
 The web site is probably the hardest to modify, but it's the entry point for many. https://github.com/interlisp/interlisp.github.io make changes.
 README files should explain what is there in terms of files and so forth. 
