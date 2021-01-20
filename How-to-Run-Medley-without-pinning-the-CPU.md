@@ -1,4 +1,7 @@
-I'm not sure what systems this works on, please report your experience
+Medley Interlisp was originally designed with a "busy wait" scheduler, which keeps the Lisp process busy at all times.
+This isn't so good for many. We're experimenting with a permanent solution but this is a temporary workaround.
+
+We're not sure what systems this works on, please report your experience
 
 ```
 cd your.path.to/maiko
