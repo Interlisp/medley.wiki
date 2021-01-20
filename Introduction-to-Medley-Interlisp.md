@@ -1,3 +1,5 @@
+# Interllisp
+
 Interlisp is a dialect of Lisp and as such, it is based on the familiar
 syntax of left-parenthesis, function name, arguments, and
 right-parenthesis.  Besides many of the functions having different
@@ -85,3 +87,17 @@ and \, read macros.
 Unlike Common Lisp, Interlisp does not have a special function for
 defining macros.  Macros are defined by placing their definition on
 the property list of the symbol.
+
+# Medley Common Lisp
+
+The term "Common Lisp" covers a range of development stages, first
+defined by the book "Common Lisp, the Language" editions 1 (aka CLtL1)
+and 2 (aka CLtL2) and ultimately the ANSI Standard Common Lisp (aka ANSI).
+The Common Lisp currently supported by Medley is somewhere between
+CLtl1 and CLtl2.  We are hoping to complete the move to
+CLtl2.
+
+In Medley Common Lisp and Interlisp are fully
+integrated.  From within Common Lisp, Interlisp functions may be
+accessed through the Common Lisp package nicknamed ``IL''.
+
