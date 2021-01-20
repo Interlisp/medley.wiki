@@ -26,7 +26,7 @@ Even though each of the possible Exec's gives a default environment, all of the 
 ## Images And Files
 
 The Medley system includes a virtual machine (VM) that runs the Lisp programs.
-Medley can run Lisp code interactively or compiled into the byte-code for the
+Medley can run Lisp code interpreted or compiled into the byte-code for the
 Medley VM.  This is a bit similar to the Java Virtual Machine or the .NET CLR but
 much more similar to the Smalltalk or Squeak environment.
 
@@ -51,40 +51,28 @@ disk files.  This is called the ``File Package''.
 
 Medley utilizes the following file types:
 
-@table @code
-@item lisp.virtualmem
-This is located in your home directory and is an image of the last
-time Medley was run.  If you start Medley without specifying an image to run, 
-this image is used.
-@item XXXX.SYSOUT
-This is an image that was explicitly saved by the developer.  This may
-be loaded by specifying its name when starting Medley.
-@item XXXX (no file name extension)
-Source files created with the ``File Package''.
-@item XXXX.LCOM
-Compiled versions of the XXXX files
-@item XXXX.DFASL
-Another compiled form of XXXX files
-@item XXXX.TEDIT
-Text (like a word processor) in a Medley-specific format
-@end table
+* `lisp.virtualmem`: This is located in your home directory and is an image of the last time Medley was run.  If you start Medley without specifying an image to run, this image is used.
+* `XXXX.SYSOUT`: This is an image that was explicitly saved by the developer.  This may be loaded by specifying its name when starting Medley.
+* `XXXX` (no file name extension): Source files created with the ``File Package''.
+* `XXXX.LCOM`: Compiled versions of the XXXX files
+* `XXXX.DFASL`: Another compiled form of XXXX files
+* `XXXX.TEDIT`: Text (like a word processor) in a Medley-specific format
 
-@section Project Directory
+## Project Directory
 
-Medley has something called its ``connected directory''.  This is just
-another way to say ``working directory''.  All file reads and writes
+Medley has something called its "connected directory".  This is just
+another way to say "working directory".  All file reads and writes
 occur (if no path is specified) in the connected directory.  When Medley
 first starts up, its connected directory is your home directory.  This
-can be changes by executing one of the following commands:
+can be changed by executing one of the following commands:
 
-@example
+```
 cd MyProject
-@end example
+```
 or
-@example
+```
 (CNDIR "MyProject")
-@end example
-
+```
 You will see the connected directory displayed at the top of the Medley
 window.  Once the connected directory has been changed, all future
 image saves or file loads or saves will occur in this directory.  Additionally,
@@ -92,68 +80,48 @@ this directory will be saved in the image so when you re-load the image, you
 will already be in the desired directory.
 
 One thing to note, however, is that the default image
-``lisp.virtualmem'' will still be saved in your home directory.  This
+`lisp.virtualmem` will still be saved in your home directory.  This
 assures that if you start Medley up without specifying an image, you
 will return to the last environment you were in.
 
-
-@section Saving And Running Images
-
-An image of the running system is automatically created every time you
-logout.  This file is named ``lisp.virtualmem'' and is placed in your
-home directory.  This way, when you restart the system you'll be right
-where you left off.
+## Saving And Running Images
 
 You can also manually save an image to a specific file at any point by
 typing the following from an Interlisp prompt:
 
-@example
+```
 (SYSOUT "my-file")
-@end example
+```
+This will save your running image to a file named `my-file.SYSOUT` that can be loaded again by passing that file name to the
+`run-medley` command.
 
-This will save your running image to a file named ``my-file.SYSOUT''
-that can be loaded again by passing that file name to the
-@code{./run-medley} command.
-
-@section Creating And Editing Functions
+### Creating And Editing Functions
 
 Objects (function, variables, etc.) can be credited and edited
 as follows:
 
-@example
+```
 ED(myfunc)
-@end example
-
+```
 First, if it is a new object, the system will ask what type of object
-it is.  After that the user will be presented with a GUI structure editor
+it is.  After that, the user will be presented with a GUI structure editor
 where the object may be defined or edited.
 
 When the window is closed, via right-clicking on the title bar,
 the object will be saved.
 
-
-
-@section Saving & Loading Source Code To/From Disk Files
+### Saving & Loading Source Code To/From Disk Files
 
 When you edit or define a function, a variable, etc., Medley keeps
 track of the fact that they have been created or edited.  These
 functions and variables are grouped and ultimately get associated with
 a file on your disk.  In places, Interlisp refers to these disk files
-as ``symbolic files''.
+as "symbolic files".
 
-@table @code
-@item FILELST
-list of user files the system is aware of
-@item SYSFILES
-list of system files loaded
-@item (FILES?)
-prompts user for which file to associate newly defined functions,
-variables, etc.
-@item (MAKEFILE "myfile")
-writes out all of the functions, variables, etc. that have been
-associated with file ``myfile''
-@item (LOAD "myfile")
-loads a previously saved file
-@item (CLEANUP)
-interactively save all changed files
-@end table
+* `FILELST` - list of user files the system is aware of
+* `SYSFILES` - list of system files loaded
+* `(FILES?)` - prompts user for which file to associate newly defined functions, variables, etc.
+* `(MAKEFILE "myfile")` - writes out all of the functions, variables, etc. that have been associated with file "myfile"
+* `(LOAD "myfile")` - loads a previously saved file
+* `(LOAD "myfile.LCOM")`  - load a previously compiled file
+* `(CLEANUP)` - interactively save and compile all changed files
