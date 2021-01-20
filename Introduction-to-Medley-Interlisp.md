@@ -101,3 +101,15 @@ In Medley Common Lisp and Interlisp are fully
 integrated.  From within Common Lisp, Interlisp functions may be
 accessed through the Common Lisp package nicknamed ``IL''.
 
+# Continuing On
+
+This introduction was designed to provide the most general of
+information -- just enough to get you started.  Medley comes
+with extensive documentation.  First, Medley includes a
+full primer at `medley/docs/primer`.
+
+Medley also includes a full, online reference that is available
+through the Medley System as follows:
+
+* right-click on the desktop to get to the system menu
+* select DInfo
