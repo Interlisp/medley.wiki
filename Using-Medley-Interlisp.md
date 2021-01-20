@@ -1,3 +1,5 @@
+Some very basics -- enough to get you to find the Medley User's Guide of ~30 years ago.
+
 # Interlisp
 
 Interlisp is a dialect of Lisp and as such, it is based on the familiar
