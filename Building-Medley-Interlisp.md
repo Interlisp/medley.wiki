@@ -30,55 +30,26 @@ defines `CC` for `gcc`. For example, Linux on a 64-bit x86 will use `makefile-li
 
 This creates the virtual machine in the `maiko/linux.x86_64` directory.
 
-### Mac
+### Mac (x86)
 
 Building for the Mac requires an X-Server.  An X-server for x86 can be freely obtained 
 at @uref{https://www.xquartz.org/}.  Download and install it.
 
-After that, Maiko build just like it does on Linux:
+After that, Maiko builds just like it does on Linux:
 
 ```
 $ cd maiko/bin
 $ ./makeright x
 ```
 
-## Running The System
+### MacOS 11
 
-The system can be run by typing:
-```
-$ medley/run-medley
-```
+From Issue #69 Update build files for M1 Mac
 
-Or, if you wish to start Medley up with a particular image:
+The process is similar _except_ for the X client libraries. XQuartz has moved on to https://x.org which you can get through MacPorts.
 
-```
-$ cd medley
-$ ./run-medley <image-file-name>
-```
+* uninstall XQuartz if you ever installed it (Drag icon to trash and empty trash. You may need to `rm -rf /opt/X11` also). 
+* install MacPorts (for arm64)
+* sudo port install xorg   #  You might be able to get away with just "xorg-server"
 
-Once the system comes up, give it a few seconds to initialize.
-
-The first time the system is run it loads the system image that comes
-with the system.  When you exit the system (or "do a `SaveVM`" menu option)
-the state of your machine is saved
-in a file named `~/lisp.virtualmem`.  Subsequent system startups 
-load the `~/lisp.virtualmem` image by default.
-
-### Exiting The System
-
-The system may be exited from the Interlisp prompt by typing:
-
-```
-(LOGOUT)
-```
-
-Or from the Common Lisp prompt with:
-```
-(IL:LOGOUT)
-```
-When you logout of the system, Medley automatically creates a binary
-dump of your system located in your home directory named
-``lisp.virtualmem''. The next time you run the system, if you don't
-specify a specific image to run, Medley restores that image so that
-you can continue right where you left off.
-
+then build maiko as above.
