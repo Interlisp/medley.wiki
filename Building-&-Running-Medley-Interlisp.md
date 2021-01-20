@@ -1,5 +1,5 @@
-Medley is open-source and may be obtained from GitHub.  It is
-currently portable to Linux and Apple Mac systems.
+Medley Interlisp is open-source and may be obtained from GitHub.  It is
+currently portable to Linux and Apple MacOS systems. as well as Windows using WSL.
 The core is written in portable C but the system depends on the
 X11 system for its display.
 
@@ -25,11 +25,10 @@ $ ./makeright x
 ```
 Notes:
 
-* If you prefer using `gcc` over `clang`, you will need to edit the makefile for your configuration 
- and comment out the line (with a #) that defines `CC` for
+* If you prefer using `gcc` over `clang`, you will need to edit the makefile for your configuration and comment out the line (with a #) that defines `CC` for
 `clang` and uncomment the line (delete the #) for the line that
-defines `CC` for `gcc`. For example, Linux on an 64-bit x86 will use `makefile-linux.x86_64-x`.
-* There is a cmake configuration.
+defines `CC` for `gcc`. For example, Linux on a 64-bit x86 will use `makefile-linux.x86_64-x`.
+* There is a cmake configuration (TBD)
 
 This creates the virtual machine in the `maiko/linux.x86_64` directory.
 
