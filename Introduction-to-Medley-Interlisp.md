@@ -1,4 +1,4 @@
-# Interllisp
+# Interlisp
 
 Interlisp is a dialect of Lisp and as such, it is based on the familiar
 syntax of left-parenthesis, function name, arguments, and
