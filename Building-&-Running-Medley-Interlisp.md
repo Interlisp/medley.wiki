@@ -1,9 +1,7 @@
 Medley Interlisp is open-source and may be obtained from GitHub.  It is
-currently portable to Linux and Apple MacOS systems. as well as Windows using WSL.
+currently portable to Linux and Apple MacOS systems, as well as Windows using WSL.
 The core is written in portable C but the system depends on the
 X11 system for its display.
-
-# Building The System
 
 ## Obtaining The System
 
