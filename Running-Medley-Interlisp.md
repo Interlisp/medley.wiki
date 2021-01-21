@@ -4,11 +4,11 @@ $ cd medley
 $ ./run-medley
 ```
 
-Or, if you wish to start Medley up with a particular image:
+Or, if you wish to start Medley up with a particular image file (SYSOUT):
 
 ```
 $ cd medley
-$ ./run-medley <image-file-name>
+$ ./run-medley <SYSOUT-file-name>
 ```
 
 Once the system comes up, give it a few seconds to initialize.
