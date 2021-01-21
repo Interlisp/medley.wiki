@@ -1,9 +1,8 @@
 
-## Running The System
-
-The system can be run by typing:
+## Running Medley can be done by typing:
 ```
-$ medley/run-medley
+$ cd medley
+$ ./run-medley
 ```
 
 Or, if you wish to start Medley up with a particular image:
