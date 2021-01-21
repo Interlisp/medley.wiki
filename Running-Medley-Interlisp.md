@@ -1,5 +1,4 @@
-
-## Running Medley can be done by typing:
+Running Medley can be done by typing:
 ```
 $ cd medley
 $ ./run-medley
