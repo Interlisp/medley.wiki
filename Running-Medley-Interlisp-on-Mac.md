@@ -1,3 +1,4 @@
+From a Terminal window, follow the [Building](https://github.com/Interlisp/medley/wiki/Building-Medley-Interlisp) and [Running](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp) instructions.
 
 ### Middle-mouse tweak
 
