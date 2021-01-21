@@ -1,4 +1,4 @@
-As an experiment, we're setring up a way to use Medley Interlisp via a pre-built Docker configuration.
+As an experiment, we're setring up a way to use Medley Interlisp via a pre-built Docker configuration. As part of the experiment,  we've set  up a docker container that contains Xvnc (a kind of protocol gateway) so you would just need a VNC client.
 
 If this is your first time working with Docker, you'll want to [install it](https://docs.docker.com/get-docker/) before continuing. You'll also need a modern VNC client; [TightVNC](https://www.tightvnc.com/) works well.
 
