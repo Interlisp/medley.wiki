@@ -53,3 +53,5 @@ As opposed to having two language sub-systems (Interlisp and Common
 Lisp), Medley integrates the two such that both or either can be used.
 Interlisp functions as the "Interlisp" (abbrev "IL") package of Common Lisp.
 
+------------
+_Many thanks to [Blake McBride](https://github.com/blakemcbride) and his [Medley Intro](https://github.com/blakemcbride/medley-intro) from which this was taken._
