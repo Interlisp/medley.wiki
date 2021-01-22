@@ -1,4 +1,4 @@
-(See [Medley repo README](https://github.com/Interlisp/maiko/blob/master/README.md) for up-to-date instructions.
+(See [Medley repo README](https://github.com/Interlisp/medley/blob/master/README.md) for up-to-date instructions.
 Running Medley can be done by typing:
 ```
 $ cd medley
