@@ -115,3 +115,7 @@ through the Medley System as follows:
 
 * right-click on the desktop to get to the system menu
 * select DInfo
+
+
+------------
+_Many thanks to [Blake McBride](https://github.com/blakemcbride) and his [Medley Intro](https://github.com/blakemcbride/medley-intro) from which this was taken._
