@@ -1,3 +1,4 @@
+(See [Medley repo README](https://github.com/Interlisp/maiko/blob/master/README.md) for up-to-date instructions.
 Running Medley can be done by typing:
 ```
 $ cd medley
@@ -21,13 +22,13 @@ load the `~/lisp.virtualmem` image by default.
 
 ### Exiting The System
 
-The system may be exited from the Interlisp prompt by typing:
+The system may be exited from an Interlisp prompt by typing:
 
 ```
 (LOGOUT)
 ```
 
-Or from the Common Lisp prompt with:
+Or from a Common Lisp prompt with:
 ```
 (IL:LOGOUT)
 ```
