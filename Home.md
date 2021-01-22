@@ -11,8 +11,9 @@ There are lots of ways you can find out more and communicate with others:
 * * A [History Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing)
 * * [Medley Project Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit?usp=sharing)
 * * [Demo Plans](https://docs.google.com/document/d/1KSUBV95fKZr24Wj7c3SP5AaJ4wVoGROLwStoknIQl3w/edit?usp=sharing)
+* * [Slide Presentation](https://docs.google.com/presentation/d/1zxemYsUmKJStUFVkqEL4j52ZS_7CNit2PAV26ndbNNE/edit#slide=id.p)
+* * [LispUsers triage](https://docs.google.com/spreadsheets/d/1pn4UcS-9CgMLi_qeGZlOGGEusAKsNDKxz1XhLwQCgKw/edit#gid=0)
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
-* [Slide Presentation](https://docs.google.com/presentation/d/1zxemYsUmKJStUFVkqEL4j52ZS_7CNit2PAV26ndbNNE/edit#slide=id.p)
 
 ## What goes here in the Wiki?
 1. Ask the community to add their background and interest, a virtual guest book.
