@@ -1,7 +1,6 @@
 In this Wiki:
 
-[Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
-------
+
  [Introduction to Modern Medley](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 * [Building](https://github.com/Interlisp/medley/wiki/Building-Medley-Interlisp)
 * [Running](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp)
@@ -9,8 +8,10 @@ In this Wiki:
 * * [Running on Win](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Windows10)
 * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
 * [Using](https://github.com/Interlisp/medley/wiki/Using-Medley-Interlisp)
-------
 
+------
+[Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
+------
 Experiments:
 * [Running without pinning CPU](https://github.com/Interlisp/medley/wiki/How-to-Run-Medley-without-pinning-the-CPU)
 * [Running with Docker](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-with-Docker)
