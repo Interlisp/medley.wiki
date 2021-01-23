@@ -16,5 +16,6 @@ There are lots of ways you can find out more and communicate with others:
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
 
 ## What goes here in the Wiki?
-1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book).
-2. https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes[Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
+2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
+2. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
