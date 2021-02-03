@@ -7,3 +7,7 @@
 ### @masinter (Larry Masinter)
 * 1972-1986 (+ Common Lisp standard -89)
 * See [Medley Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit?usp=sharing)
+
+### @twylo (Seth Morabito)
+* No prior Interlisp or Medley experience, but some very minor Symbolics Genera experience.
+* I'm eager to learn more about the Medley system as a whole, and to contribute to its ongoing development, because I think that a rich diversity of past and present systems engineering is important to inform how we think about software in the future.
