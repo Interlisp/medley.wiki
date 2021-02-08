@@ -12,6 +12,7 @@ Next, you can either pull a prebuilt image or build from scratch:
 2. Run a VNC viewer and connect to `localhost`.
 
 ### Building from scratch
+(this stopped working, see https://github.com/Interlisp/medley/issues/177)
 
 1. Pull the latest Medley repo.
 2. `$ cd medley`
