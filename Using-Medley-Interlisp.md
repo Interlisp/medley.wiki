@@ -107,15 +107,21 @@ accessed through the Common Lisp package nicknamed ``IL''.
 
 This introduction was designed to provide the most general of
 information -- just enough to get you started.  Medley comes
-with extensive documentation.  First, Medley includes a
-full primer at `medley/docs/primer`.
+with extensive documentation. 
 
-Medley also includes a full, online reference that is available
-through the Medley System as follows:
+In searchable PDF and (imperfect) HTML:
+
+
+* (1991) [Sun User Guide](https://interlisp.org/docs/SunUserGuide.pdf) ([HTML](https://interlisp.org/SunUserGuide.html))
+* (1992) [Medley for the Novice](https://interlisp.org/docs/Medley-Primer.pdf) ([HTML](https://interlisp.org/Primer.html))
+* (1993) [Interlisp Reference Manual](https://Interlisp.org/docs/IRM.pdf)  ([HTML](https://Interlisp.org/IRM.html)) 
+
+Medley Interlisp also includes an online reference:
 
 * right-click on the desktop to get to the system menu
 * select DInfo
 
+_or_, at any prompt, the `man` command will look up an (Interlisp) symbol.
 
 ------------
-_Many thanks to [Blake McBride](https://github.com/blakemcbride) and his [Medley Intro](https://github.com/blakemcbride/medley-intro) from which this was taken._
+_Many thanks to [Blake McBride](https://github.com/blakemcbride) and his [Medley Intro](https://github.com/blakemcbride/medley-intro) from which this was initially taken._
