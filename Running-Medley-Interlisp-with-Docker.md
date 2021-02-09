@@ -19,3 +19,6 @@ Next, you can either pull a prebuilt image or build from scratch:
 4. `$ docker build . -t interlisp/medley`
 5. And then as above.
 
+### Tuning the build
+
+Many of the files in this repo aren't relevant to the Docker container and don't need to be included or are already packaged in the inits we include. That's what `.dockerignore` is for: if you spot a file/directory that shouldn't be included, add it to `.dockerignore` and submit a PR.
