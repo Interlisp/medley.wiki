@@ -72,7 +72,8 @@ being evaluated.
 
 Interlisp supports spread and no-spread lambda arguments similar to
 Common Lisp.  However, Interlisp treats all arguments as
-optional and ignores extra arguments.
+optional (if not provided they default to NIL) and ignores extra arguments
+(no warning or error is raised).
 
 ## Macros
 
