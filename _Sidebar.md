@@ -8,6 +8,7 @@ In this Wiki:
 * * [Running on Win](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Windows10)
 * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
 * [Using](https://github.com/Interlisp/medley/wiki/Using-Medley-Interlisp)
+* * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
 
 ------
 [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
