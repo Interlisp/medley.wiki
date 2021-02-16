@@ -7,3 +7,11 @@ In an Interlisp Exec, type one of the following:
 (FONTSET 'HUGE)
 ```
 **New** windows and future lines in the Exec will now be in a larger font.
+## Edit a function definition
+To edit the definition of a function FOO, type into an Interlisp Exec:
+```
+(DF FOO)
+```
+This will let you draw out a new SEdit window, which you can use to edit the code.
+
+Middle-click in the titlebar to get additional options.
