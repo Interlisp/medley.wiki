@@ -4,7 +4,7 @@
 There are lots of ways you can find out more and communicate with others:
 
 * Web site [https://interlisp.org](https://interlisp.org).  [Here](https://github.com/interlisp/interlisp.github.io) to make changes.
-* README files in the Interlisp repositories (explaining what is there
+* README files in the Interlisp repositories (explaining what is there, and basic build instructions).
 * The Medley repository [Issues](https://github.com/Interlisp/medley/issues) and [Discussions](https://github.com/Interlisp/medley/discussions)
 * Two Google Groups/mailing lists with archives: [interlisp](https://groups.google.com/g/interlisp) and [lispcore](https://groups.google.com/g/lispcore).
 * Some files managed via Google docs 
@@ -18,4 +18,4 @@ There are lots of ways you can find out more and communicate with others:
 ## What goes here in the Wiki?
 1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
-2. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
