@@ -12,15 +12,15 @@ and Common Lisp, it will attempt to detail the more fundamental
 differences between the two.  The reference manual may be used for a
 detailed description of the Interlisp functions.
 
-## Case
+## Upper- and Lower Case
 
 Interlisp uses mixed case.  That is, upper-case letters and lower-case
 letters are treated as different.  This means you can have a variable
 name `my-var` and a variable named `MY-VAR` that are unique and
-unrelated to each other.  This is similar to most languages such as
-C, C#, Java, Python, etc.
+unrelated to each other. This is true for Common Lisp too, but
+the READ function in Common Lisp translates.
 
-Most Interlisp primitives are in upper case.
+Most Interlisp primitives are upper case.
 
 As a side note, the Medley system includes a package called DWIM (Do
 What I Mean).  This system reads in what you type and attempts to
