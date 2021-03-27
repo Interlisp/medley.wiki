@@ -3,8 +3,8 @@
 
 There are lots of ways you can find out more and communicate with others:
 
-* Web site [https://interlisp.org](https://interlisp.org). [Here](https://github.com/interlisp/interlisp.github.io) to make changes.
-  * [Interlisp Reference Manual](https://interlisp.org/docs/IRM.pdf)
+* Web site [https://interlisp.org](https://interlisp.org). [Here](https://github.com/interlisp/interlisp.github.io) to make changes. The sources for creating documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs) as well as online help.
+  * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
   * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
   * [Sun User's Guide](https://interlisp.org/ocs/SunUserGuide.pdf)
   * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
