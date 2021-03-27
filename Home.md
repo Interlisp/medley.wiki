@@ -3,8 +3,12 @@
 
 There are lots of ways you can find out more and communicate with others:
 
-* Web site [https://interlisp.org](https://interlisp.org).  [Here](https://github.com/interlisp/interlisp.github.io) to make changes.
-* README files in the Interlisp repositories (explaining what is there, and basic build instructions).
+* Web site [https://interlisp.org](https://interlisp.org). [Here](https://github.com/interlisp/interlisp.github.io) to make changes.
+  * [Interlisp Reference Manual](https://interlisp.org/docs/IRM.pdf)
+  * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
+  * [Sun User's Guide](https://interlisp.org/ocs/SunUserGuide.pdf)
+  * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
+* README files in the Interlisp repositories (explaining what is there); see [medley](https://github.com/Interlisp/medley/blob/master/README.md) and [maiko](https://github.com/Interlisp/maiko/blob/master/README.md) readme's.
 * The Medley repository [Issues](https://github.com/Interlisp/medley/issues) and [Discussions](https://github.com/Interlisp/medley/discussions)
 * Two Google Groups/mailing lists with archives: [interlisp](https://groups.google.com/g/interlisp) and [lispcore](https://groups.google.com/g/lispcore).
 * Some files managed via Google docs 
