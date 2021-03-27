@@ -18,6 +18,8 @@ There are lots of ways you can find out more and communicate with others:
   * [Slide Presentation for LispNYC](https://docs.google.com/presentation/d/1zxemYsUmKJStUFVkqEL4j52ZS_7CNit2PAV26ndbNNE/edit#slide=id.p)
   * [LispUsers triage](https://docs.google.com/spreadsheets/d/1pn4UcS-9CgMLi_qeGZlOGGEusAKsNDKxz1XhLwQCgKw/edit#gid=0)
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
+* Some videos (by others) on YouTube mainly:
+  * [LiapNYC Project Overview](https://youtu.be/x6-b_hazcyk) (with [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
 
 ## What goes here in the Wiki?
 1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
