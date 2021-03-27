@@ -5,12 +5,17 @@ X11 system for its display.
 
 ## Obtaining The System
 
+
 The system comes in two parts.  The first is the C-based
-virtual machine [maiko](https://github.com/Interlisp/maiko).
+virtual machine [maiko](https://github.com/interlisp/maiko).
 
-The remainder of the system may be obtained from
-the [medley](https://github.com/Interlisp/medley) repository.
+The remainder of the system is OS / architecture independent.
+the [medley](https://github.com/interlisp/medley) repository.
 
-Once the system has been cloned (or downloaded and zip file contents extracted), you should have two directories named `maiko` and `medley`. Maiko can be built with one command. Medley has both images (SYSOUT) files plus all the other sources and documents to modify or build more.
+You can now load Medley Interlisp from a [release](https://github.com/interlisp/medley/releases)
+without building anything, For more notes, see the release description.
+
+
+Once the system has been cloned (or downloaded and tgz file contents extracted), you should have two directories named `maiko` and `medley`. Maiko can be built with one command. Medley has both images (SYSOUT) files plus all the other sources and documents to modify or build more.
 
 See [The Maiko README](https://github.com/Interlisp/maiko/blob/master/README.md) for current build instructions.
