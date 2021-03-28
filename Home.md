@@ -19,9 +19,10 @@ There are lots of ways you can find out more and communicate with others:
   * [LispUsers triage](https://docs.google.com/spreadsheets/d/1pn4UcS-9CgMLi_qeGZlOGGEusAKsNDKxz1XhLwQCgKw/edit#gid=0)
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
 * Some videos (by others) on YouTube mainly:
-  * [LiapNYC Project Overview](https://youtu.be/x6-b_hazcyk) (with [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
-
+  * [Larry Masinter, The Medley Interlisp Project: Status and Plans](https://youtu.be/x6-b_hazcyk) (with [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
+  * [CCC talk What have we lost?](https://www.youtube.com/watch?v=7RNbIEJvjUA&t=841s)
 ## What goes here in the Wiki?
 1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+
