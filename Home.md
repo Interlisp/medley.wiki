@@ -3,11 +3,14 @@
 
 There are lots of ways you can find out more and communicate with others:
 
-* Web site [https://interlisp.org](https://interlisp.org). [Here](https://github.com/interlisp/interlisp.github.io) to make changes. The sources for creating documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs) as well as online help.
+* Web site [https://interlisp.org](https://interlisp.org). (To change the website, go [Here](https://github.com/interlisp/interlisp.github.io).)
+* The web site serves various documents:
   * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
   * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
   * [Sun User's Guide](https://interlisp.org/ocs/SunUserGuide.pdf)
   * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
+* The sources for creating those PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
+* From inside Medley using the "man" command, or the DInfo menu when right-clicking on the background
 * README files in the Interlisp repositories (explaining what is there); see [medley](https://github.com/Interlisp/medley/blob/master/README.md) and [maiko](https://github.com/Interlisp/maiko/blob/master/README.md) readme's.
 * The Medley repository [Issues](https://github.com/Interlisp/medley/issues) and [Discussions](https://github.com/Interlisp/medley/discussions)
 * Two Google Groups/mailing lists with archives: [interlisp](https://groups.google.com/g/interlisp) and [lispcore](https://groups.google.com/g/lispcore).
