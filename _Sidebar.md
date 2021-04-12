@@ -1,7 +1,7 @@
 In this Wiki:
 
 
- [Medley Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
+ [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 * [Building](https://github.com/Interlisp/medley/wiki/Building-Medley-Interlisp)
 * [Running](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp)
   * [Running on Mac](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Mac)
