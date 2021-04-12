@@ -1,13 +1,19 @@
 # Welcome to the Medley Interlisp Wiki!
+
+## What's here in the Wiki?
+1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
+2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
+3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+
 ## Communication
 
-There are lots of ways you can find out more and communicate with others:
+Other ways you can find out more and communicate with others:
 
 * Web site [https://interlisp.org](https://interlisp.org). (To change the website, go [Here](https://github.com/interlisp/interlisp.github.io).)
 * The web site serves various documents:
   * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
   * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
-  * [Sun User's Guide](https://interlisp.org/ocs/SunUserGuide.pdf)
+  * [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf)
   * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
 * The sources for creating those PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
 * From inside Medley using the "man" command, or the DInfo menu when right-clicking on the background
@@ -24,8 +30,5 @@ There are lots of ways you can find out more and communicate with others:
 * Some videos (by others) on YouTube mainly:
   * [Larry Masinter, The Medley Interlisp Project: Status and Plans](https://youtu.be/x6-b_hazcyk) (with [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
   * [CCC talk What have we lost?](https://www.youtube.com/watch?v=7RNbIEJvjUA&t=841s)
-## What goes here in the Wiki?
-1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
-2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
-3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+
 
