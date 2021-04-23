@@ -31,4 +31,5 @@ Other ways you can find out more and communicate with others:
   * [Larry Masinter, The Medley Interlisp Project: Status and Plans](https://youtu.be/x6-b_hazcyk) (with [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
   * [CCC talk What have we lost?](https://www.youtube.com/watch?v=7RNbIEJvjUA&t=841s)
 
+If you are interested in Interlisp: [INTERLISP The Language And Its Usage by Stephen H. Kaisler](https://archive.org/details/interlisp-the-language-and-its-usage-kaisler) at archive.org. Thanks to [Twylo](https://www.reddit.com/user/Twylo/) who took care to scan the book.
 
