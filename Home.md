@@ -1,11 +1,11 @@
-# Welcome to the Medley Interlisp Wiki!
+## Welcome to the Medley Interlisp Wiki!
 
-## What's here in the Wiki?
+### What's here in the Wiki?
 1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
-Other ways you can find out more (and communicate with others):
+Other ways you can find out more (and communicate with others)
 
 ### Web site
 
@@ -24,7 +24,7 @@ The web site serves various documents in PDF:
 The Interlisp TEdit sources for some of the PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
 
 ### Zotero
-* A [Interlisp](https://www.zotero.org/groups/2914042/interlisp/library) bibliography (under development)
+* 🔥 [Interlisp Bibliography](https://www.zotero.org/groups/2914042/interlisp/library) (under development)
 
 ### In Medley Interlisp
 * Use the "man" command, or the DInfo menu when right-clicking on the background
@@ -56,6 +56,7 @@ The Interlisp TEdit sources for some of the PDF documents are in the [medley rep
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
 
 ### YouTube
-* [Larry Masinter, The Medley Interlisp Project: Status and Plans](https://youtu.be/x6-b_hazcyk) (with [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
+* [Larry Masinter, The Medley Interlisp Project: Status and Plans](https://youtu.be/x6-b_hazcyk)
+    See [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
 * [CCC talk What have we lost?](https://www.youtube.com/watch?v=7RNbIEJvjUA&t=841s)
 
