@@ -5,30 +5,31 @@
 2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
-## Other Resources
-
 Other ways you can find out more (and communicate with others):
 
 ### Web site
 
-[https://interlisp.org](https://interlisp.org). (To change the website, go [Here](https://github.com/interlisp/interlisp.github.io).)
+[https://interlisp.org](https://interlisp.org).
+ (To change the website, go [Here](https://github.com/interlisp/interlisp.github.io).)
 
 
-The web site serves various documents:
+The web site serves various documents in PDF:
 
-*   🔥[INTERLISP The Language And Its Usage by Stephen H. Kaisler](https://interlisp.org/docs/Interlisp-language-usage-sk.pdf) (1986)
-    Also one large original scan in [Document Cloud](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:0f3730a9-ebcd-45d6-a5cf-04b1c2d6b1fd)
+* 🔥[INTERLISP The Language And Its Usage](https://interlisp.org/docs/Interlisp-language-usage-sk.pdf). (1986 book by Stephen H. Kaisler).
 * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
 * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
 * [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf)
 * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
 
-The sources for creating those PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
+The Interlisp TEdit sources for some of the PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
 
-### when running Medley
-* From inside Medley using the "man" command, or the DInfo menu when right-clicking on the background
+### Zotero
+* A [Interlisp](https://www.zotero.org/groups/2914042/interlisp/library) bibliography (under development)
 
-### From Interlisp Repositories
+### In Medley Interlisp
+* Use the "man" command, or the DInfo menu when right-clicking on the background
+
+### From Interlisp GitHub repositories
  
 * README files in the GitHub Interlisp repositories 
   * [medley](https://github.com/Interlisp/medley/blob/master/README.md) and 
@@ -45,7 +46,7 @@ The sources for creating those PDF documents are in the [medley repo 'docs' dire
 
 ### Google Docs
  
-* A [History Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing)
+* [Interlisp History](https://docs.google.com/document/d/1znqCtOMNYP3sb1UVv1S3iYEZIcboL9-SwTSiym6Zym8/edit?usp=sharing) and [Interlisp Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing) (should be merged)
 * [Medley Project Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit?usp=sharing)
 * [Demo Plans](https://docs.google.com/document/d/1KSUBV95fKZr24Wj7c3SP5AaJ4wVoGROLwStoknIQl3w/edit?usp=sharing)
 * [Slide Presentation for LispNYC](https://docs.google.com/presentation/d/1zxemYsUmKJStUFVkqEL4j52ZS_7CNit2PAV26ndbNNE/edit#slide=id.p)
