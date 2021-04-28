@@ -16,8 +16,7 @@ Other ways you can find out more (and communicate with others):
 
 The web site serves various documents:
 
-*   🔥[INTERLISP The Language And Its Usage by Stephen H. Kaisler](https://archive.org/details/interlisp-the-language-and-its-usage-kaisler) (1986)
-    [part1](https://interlisp.org/docs/Interlisp-Language-Usage-SK-part1.pdf) and [part2](https://interlisp.org/docs/Interlisp-Language-Usage-SK-part2.pdf). 
+*   🔥[INTERLISP The Language And Its Usage by Stephen H. Kaisler](https://interlisp.org/docs/Interlisp-language-usage-sk.pdf) (1986)
     Also one large original scan in [Document Cloud](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:0f3730a9-ebcd-45d6-a5cf-04b1c2d6b1fd)
 * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
 * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
