@@ -9,16 +9,17 @@ After trying other alternatives, I'm coming back to using the Wiki for agendas
 - Anyone can update easily
 
 This week, we will (hopefully) see John Vittal and Steve Kaisler (who joined us last Monday)
-* Introductions & usual 'round table'
+* Introductions & usual 'round table'. Topic suggestions
    * John Vittal welcome
    * Steve Kaisler's Interlisp book and Volume II plans
     (Any success loading release?)
    * Bibliography (Abe)
    * EOL change in sources (Ron)
+   * Lispusers (Herb?)
 * Other topics if there's time
    * Loadups, releases
-   * DEFAULTPRINTINGHOST
-   * LispUsers cleanup
+   * defaults for printing
+
    
 
 ### **Agenda 25 Jan 2021**
