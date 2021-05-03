@@ -5,19 +5,21 @@ please add any agenda items
 
 ### **Agenda 3 May 2021**
 After trying other alternatives, I'm coming back to using the Wiki for agendas
-- it's easy to find
+- it's easy to find (not getting lost)
 - Anyone can update easily
 
 This week, we will (hopefully) see John Vittal and Steve Kaisler (who joined us last Monday)
-* Introductions
-* Usual round table what you've been up to, including
+* Introductions & usual 'round table'
+   * John Vittal welcome
+   * Steve Kaisler's Interlisp book and Volume II plans
+    (Any success loading release?)
    * Bibliography (Abe)
    * EOL change in sources (Ron)
-* Other topics if there's time (after 11:30)
+* Other topics if there's time
    * Loadups, releases
    * DEFAULTPRINTINGHOST
    * LispUsers cleanup
-
+   
 
 ### **Agenda 25 Jan 2021**
 - Recent documentation updates (READMEs, Wiki) and plans
