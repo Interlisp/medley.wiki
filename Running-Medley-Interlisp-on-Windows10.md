@@ -1,14 +1,22 @@
-If you have Docker for Windows, try [Running on Docker](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-with-Docker).
-
 ## Running Medley on Windows with WSL2
 
-Get a Windows X server; for example, [Xming](https://sourceforge.net/projects/xming/). Installing the default options will do.
 
-Get [WSL2 for Windows](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Windows10)
+Get [WSL2 for Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
+Get the [Pengwin Linux Distro](https://www.microsoft.com/store/apps/9NV1GV1PXZ6P) from the Microsoft store.
 
-Run a WSL2 distro; [Ubuntu 20.04 LTS](https://www.microsoft.com/store/apps/9n6svws3rx71) is a good choice.
-With Ubuntu you can run a [release](https://github.com/interlisp/medley/releases) or [Build](https://github.com/Interlisp/medley/wiki/Building-Medley-Interlisp) and [Run](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp) with the following caveats:
+Get an X-server for Windows. [VcXsrv](https://sourceforge.net/projects/vcxsrv/) is a good choice.
+
+Download the latest Medley and linux.x86_64 Maiko [release](https://github.com/interlisp/medley/releases),
+saving, e.g., to your Downloads windows folder, and unpack into your Linux home directory:
+```
+tar xfz /mnt/c/Users/YOURLOGIN/Downloads/medley-VERSION.tgz
+tar xvf /mnt/c/Users/YOURLOGIN/Downloads/maiko-VERSION.linux.x86_64.tgz
+```
+
+To run Medley Interlisp, make sure the X-server is running
+
+[Run](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp) with the following caveats:
 
 * With WSL, the Linux system has its own IP address. You'll need to 
 
