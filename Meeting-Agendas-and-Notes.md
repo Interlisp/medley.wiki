@@ -3,6 +3,12 @@ Zoom ID: 408 332 4290
 
 please add any agenda items
 
+### **Agenda 10 May 2021**
+* Round Table
+* Changing character encoding default
+* The "stack overflow" debugging techniques (as a "case study")
+
+
 ### **Agenda 3 May 2021**
 After trying other alternatives, I'm coming back to using the Wiki for agendas
 - it's easy to find (not getting lost)
