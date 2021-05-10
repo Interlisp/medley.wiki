@@ -5,8 +5,8 @@ please add any agenda items
 
 ### **Agenda 10 May 2021**
 * Round Table
-* Changing character encoding default
-* The "stack overflow" debugging techniques (as a "case study")
+* Changing character encoding default (Ron)
+* The [stack overflow](https://github.com/Interlisp/medley/issues/19) debugging techniques (as a "case study") 
 
 
 ### **Agenda 3 May 2021**
