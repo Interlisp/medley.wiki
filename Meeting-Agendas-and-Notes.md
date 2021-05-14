@@ -1,7 +1,17 @@
 Every Monday 10:30am PT
 Zoom ID: 408 332 4290
 
-please add any agenda items
+please add any agenda items you would like to discuss.
+
+### **Agenda 17 May 2021**
+* Introductions & round table, including:
+* Reducing git repo size (Bill Stumbo)
+* stack overflow multiple value return 
+* Versions from git (Larry)
+* Bibliography progress (Abe)
+* Progress on character encoding default (Ron)
+
+***
 
 ### **Agenda 10 May 2021**
 * Round Table
