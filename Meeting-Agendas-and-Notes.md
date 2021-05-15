@@ -6,11 +6,11 @@ please add any agenda items you would like to discuss.
 ### **Agenda 17 May 2021**
  Introductions & round table, including:
 * [Reducing git repo size](https://github.com/Interlisp/medley/discussions/102#discussioncomment-736844) (Bill Stumbo)
-* [stack overflow multiple value return bug](https://github.com/Interlisp/medley/issues/19) 
+* [stack overflow multiple value return bug](https://github.com/Interlisp/medley/issues/19)  
 * [Versions from git](https://github.com/Interlisp/medley/pull/333) (Larry)
 * [Bibliography progress](https://interlisp.org/bibliography/) (Abe)
 * [Character IO changes](https://github.com/Interlisp/medley/tree/Cleanup-character-IO-interfaces) (Ron)
-
+* [Notecards Demo](https://github.com/Interlisp/medley/issues/4) (Arun, Frank Halasz(?))
 ***
 
 ### **Agenda 10 May 2021**
