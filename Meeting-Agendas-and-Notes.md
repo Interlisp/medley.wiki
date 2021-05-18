@@ -11,7 +11,8 @@ respect everyone's conditions, and would like an explicit ack. I'll summarize be
 
 ## Agenda: Introductions & round table, including:
 * [Reducing git repo size](https://github.com/Interlisp/medley/discussions/102#discussioncomment-736844) (Bill Stumbo)
-We decided "one change at a time" even if it causes multiple force push, and invalidates forked repos without reload. (If the forkers can cope once, they can prepare for the second time). Bill will test his filter on a fork/copy and make sure it has the desired effect.
+We decided "one change at a time" even if it causes multiple force push, and invalidates forked repos (There were a small number.) If the forkers can cope once, they can prepare for the second time). Bill will test his filter on a fork/copy and make sure it has the desired effect.
+* Steve was still having problems running WSL2 on Windows. Windows 10 Home vs. Windows 10 pro. We should resurrect the original instructions for running on Oracle Virtualbox or VmWare. Making progress on INTERLISP volume 2. 
 * [Bibliography progress](https://interlisp.org/bibliography/) (Abe)
 Abe showed off the Bibliography and advanced features on Zotero.org. There's a search feature but it's buggy. (The implementation is in the GitHub Interlisp/interlisp.github.io repository.  I think Issues with the website and bibliography could just use Medley issues with tag "Documentation". 
 * Herb talked about the Docker and automation issues he was going to reverse inherit from Abe.
