@@ -2,22 +2,18 @@ Every Monday 10:30am PT
 Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
-### AgNotes 17 May 2021
+### Notes 17 May 2021
 
 These are rough notes from the meeting. I regularly record the meetings for private consumption. 
 * Let me ask each of the attendees, your decision on the question of what to do:
 stop recording, available to LispCore members, available public, available on request. I want to
 respect everyone's conditions, and would like an explicit ack. I'll summarize before acting.
 
-
-
-
-### **Agenda 17 May 2021**
- Introductions & round table, including:
+# Ageda Rearranged: Introductions & round table, including:
 * [Reducing git repo size](https://github.com/Interlisp/medley/discussions/102#discussioncomment-736844) (Bill Stumbo)
 We decided "one change at a time" even if it causes multiple force push, and invalidates forked repos without reload. (If the forkers can cope once, they can prepare for the second time). Bill will test his filter on a fork/copy and make sure it has the desired effect.
 * [Bibliography progress](https://interlisp.org/bibliography/) (Abe)
-Abe showed off the Bibliography, and advanced features on Zotero.org. There's a search feature but it's buggy. (The implementation is in the GitHub Interlisp/interlisp.github.io repository.  I think Issues with the web site and bibliography could just use Medley issues with tag "Documentation". 
+Abe showed off the Bibliography and advanced features on Zotero.org. There's a search feature but it's buggy. (The implementation is in the GitHub Interlisp/interlisp.github.io repository.  I think Issues with the website and bibliography could just use Medley issues with tag "Documentation". 
 * Herb talked about the Docker and automation issues he was going to reverse inherit from Abe.
 * [Character IO changes](https://github.com/Interlisp/medley/tree/Cleanup-character-IO-interfaces) (Ron)
 Ron described his progress.
@@ -26,7 +22,7 @@ I demoed a 'proof of concept' for pulling old versions from git. I'll keep you p
 * [Notecards Demo](https://github.com/Interlisp/medley/issues/4) (Arun, Frank Halasz(?))
 * [stack overflow multiple value return bug](https://github.com/Interlisp/medley/issues/19)  
 Nick and I talked over the fine details of who does what to the stack and why.
-The conjecture is this isn't a new bug, just a fault that was rare.
+The conjecture is this isn't a new bug, just a fault that was rare. 
 
 John Vittal, Arun Welch, Abe Jellinek, Herb Jellinek, Larry Masinter, Bill Stumbo, Nick Briggs, Ron Kaplan, John Cowan, Steve Kaisler
 
