@@ -25,7 +25,7 @@ I demoed a 'proof of concept' for pulling old versions from git. I'll keep you p
 Nick and I talked over the fine details of who does what to the stack and why.
 The conjecture is this isn't a new bug, just a fault that was rare. 
 
-John Vittal, Arun Welch, Abe Jellinek, Herb Jellinek, Larry Masinter, Bill Stumbo, Nick Briggs, Ron Kaplan, John Cowan, Steve Kaisler
+John Vittal, Arun Welch, Abe Jellinek, Herb Jellinek, Larry Masinter, Bill Stumbo, Nick Briggs, Ron Kaplan, John Cowan, Steve Kaisler, Michele Denber
 
 
 ***
