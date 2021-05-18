@@ -2,14 +2,14 @@ Every Monday 10:30am PT
 Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
-### Notes 17 May 2021
+## Notes 17 May 2021
 
 These are rough notes from the meeting. I regularly record the meetings for private consumption. 
 * Let me ask each of the attendees, your decision on the question of what to do:
 stop recording, available to LispCore members, available public, available on request. I want to
 respect everyone's conditions, and would like an explicit ack. I'll summarize before acting.
 
-# Ageda Rearranged: Introductions & round table, including:
+## Agenda: Introductions & round table, including:
 * [Reducing git repo size](https://github.com/Interlisp/medley/discussions/102#discussioncomment-736844) (Bill Stumbo)
 We decided "one change at a time" even if it causes multiple force push, and invalidates forked repos without reload. (If the forkers can cope once, they can prepare for the second time). Bill will test his filter on a fork/copy and make sure it has the desired effect.
 * [Bibliography progress](https://interlisp.org/bibliography/) (Abe)
