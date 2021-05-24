@@ -2,14 +2,21 @@ Every Monday 10:30am PT
 Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
+## Agenda 24 May 2021
+Usual round table, hoping to include topics:
+* Docker plans (Herb)
+* Filter GitHub for big files; use GitHub LFS; or both (? Bill)
+* Running in Windows? (Steve)
+* Starting an Interlisp non-profit (Larry)
+* Stack overflow bug?
+
+
 ## Notes 17 May 2021
 
 These are rough notes from the meeting. I regularly record the meetings for private consumption. 
 * Let me ask each of the attendees, your decision on the question of what to do:
 stop recording, available to LispCore members, available public, available on request. I want to
 respect everyone's conditions, and would like an explicit ack. I'll summarize before acting.
-
-## Agenda: Introductions & round table, including:
 * [Reducing git repo size](https://github.com/Interlisp/medley/discussions/102#discussioncomment-736844) (Bill Stumbo)
 We decided "one change at a time" even if it causes multiple force push, and invalidates forked repos (There were a small number.) If the forkers can cope once, they can prepare for the second time). Bill will test his filter on a fork/copy and make sure it has the desired effect.
 * Steve was still having problems running WSL2 on Windows. Windows 10 Home vs. Windows 10 pro. We should resurrect the original instructions for running on Oracle Virtualbox or VmWare. Making progress on INTERLISP volume 2. 
