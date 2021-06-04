@@ -2,6 +2,17 @@ Every Monday 10:30am PT
 Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
+
+## Agenda 7 June 2021
+* Introductions (if invitees can make it)
+* "Getting a Notecards Demo"
+* * running old sysouts with DarkStar
+* * running old sysouls with Medley 2.0 on DosBox
+* "International Keyboard Support"
+* "Zotero Interlisp bibliography"
+* * Working with Fiverr
+
+
 ## Agenda 24 May 2021
 Usual round table, hoping to include topics:
 * Docker plans (Herb)
