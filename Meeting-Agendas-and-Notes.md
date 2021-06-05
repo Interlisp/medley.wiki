@@ -5,6 +5,7 @@ please add any agenda items you would like to discuss.
 
 ## Agenda 7 June 2021
 * Introductions (if invitees can make it)
+* Docker (Herb)
 * Topic "Notecards Demo" 
 1) running old sysouts with DarkStar
 2) running old sysouls with Medley 2.0 on DosBox
@@ -13,7 +14,6 @@ please add any agenda items you would like to discuss.
 * "Zotero Interlisp bibliography"
 * * Working with Fiverr
 * git-versions
-* Docker?
 * GitHub space plan
 
 
