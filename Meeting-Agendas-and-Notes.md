@@ -3,6 +3,18 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 14 Jun 2021
+
+some topics to touch base on
+
+* Docker (Herb)
+* Notecards demo (Frank?)
+* Medley 2.0 on DOSBox (Arun?)
+* Space and versions and file name case (Bill? Larry)
+* EOL convention problems with DFASLs? (Ron?)
+* Meeting recordings available to LispCore for 2 weeks 
+
+
 ## Agenda 7 June 2021
 * Introductions (if invitees can make it)
 * Docker (Herb)
