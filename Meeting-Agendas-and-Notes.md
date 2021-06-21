@@ -3,6 +3,11 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 21 Jun 2021
+
+Usual round-table status and plans
+
+
 ## Agenda 14 Jun 2021
 
 some topics to touch base on
