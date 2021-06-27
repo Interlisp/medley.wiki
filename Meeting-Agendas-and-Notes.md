@@ -5,7 +5,7 @@ please add any agenda items you would like to discuss.
 
 ## Agenda 28 Jun 2021
 
-I'd like some feedback on [Project Organizatoin](https://github.com/Interlisp/medley/wiki/Ongoing-projects-Medley-Interlisp-Project).
+I'd like some feedback on [Project Organization](https://github.com/Interlisp/medley/wiki/Ongoing-projects-Medley-Interlisp-Project).
 My hope is to use this organization to drive the agenda.
 
 
