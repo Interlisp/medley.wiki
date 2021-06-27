@@ -1,7 +1,9 @@
 
 Ongoing development projects:
 * C cleanup
-* Docker
+* Releases
+   * GitHub actions
+   * Docker
 * Versions & file naming
 * Unicode
 * Repo size
