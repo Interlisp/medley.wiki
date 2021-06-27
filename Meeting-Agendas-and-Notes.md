@@ -3,6 +3,12 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 28 Jun 2021
+
+I'd like some feedback on [Project Organizatoin](https://github.com/Interlisp/medley/wiki/Ongoing-projects-Medley-Interlisp-Project).
+My hope is to use this organization to drive the agenda.
+
+
 ## Agenda 21 Jun 2021
 
 Usual round-table status and plans
