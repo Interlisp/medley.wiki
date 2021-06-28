@@ -1,6 +1,9 @@
 
 Ongoing development projects:
-* C cleanup
+* Maiko cleanup
+  * Stack overflow mv return bug
+  * running without interrupt on X data
+  * running without CPU pinning
 * Releases
    * GitHub actions
    * Docker
