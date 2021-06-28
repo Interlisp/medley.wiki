@@ -7,6 +7,7 @@ Ongoing development projects:
 * Versions & file naming
 * Unicode
 * Repo size
+* CLtL2/ANSI
 
 * Lispusers & application
    * notecards
