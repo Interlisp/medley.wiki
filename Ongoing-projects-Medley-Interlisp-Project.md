@@ -9,7 +9,7 @@ Ongoing development projects:
    * run in a browser with WebASM [Issue #40](https://github.com/Interlisp/medley/issues/40)
    * bigger screen bitmap [Issue #39](https://github.com/Interlisp/medley/issues/39)
    * international keyboards [Issue #334](https://github.com/Interlisp/medley/issues/334)
-* Release automation Issues [#177](https://github.com/Interlisp/medley/issues/177) [#266](https://github.com/Interlisp/medley/issues/266] [#300](https://github.com/Interlisp/medley/issues/300) and PR [#233](https://github.com/Interlisp/medley/pull/233)
+* Release automation Issues [#177](https://github.com/Interlisp/medley/issues/177), [#266](https://github.com/Interlisp/medley/issues/266), [#300](https://github.com/Interlisp/medley/issues/300) and PR [#233](https://github.com/Interlisp/medley/pull/233)
    * GitHub actions
    * Docker
 * Older Interlisp & Medley
