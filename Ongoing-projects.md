@@ -1,5 +1,5 @@
 My hope is to use this to plan meeting agendas.  
-Ongoing development projects:
+
 * [maiko](https://github.com/Interlisp/medley/labels/maiko) issues
   * Stack overflow mv return bug [issue #19](https://github.com/Interlisp/medley/issues/19) 
   * running without interrupt on X [issue #103](https://github.com/Interlisp/medley/issues/103)
