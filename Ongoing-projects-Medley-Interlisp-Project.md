@@ -17,7 +17,7 @@ Ongoing development projects:
    * DOSBox
    * Interlisp-10
 * Versions & file naming in repo [Issue #265](https://github.com/Interlisp/medley/issues/265), 
-[Issue #226](https://github.com/Interlisp/medley/issues/226), [Issue 
+[Issue #226](https://github.com/Interlisp/medley/issues/226) 
 * EOL default [Issue #2](https://github.com/Interlisp/medley/issues/2)
 * Unicode (see rmk 6/28/2021 0:30) Issue [313](https://github.com/Interlisp/medley/issues/313) and [Issue#100](https://github.com/Interlisp/medley/issues/100)
 * Repo size [Discussion #102](https://github.com/Interlisp/medley/discussions/102)
@@ -26,12 +26,12 @@ Ongoing development projects:
    * notecards
    * loops
    * rooms
-Ongoing other tasks
 * documentation
   * book
   * wiki - getting started
   * bibliography [Issue #299](https://github.com/Interlisp/medley/issues/299), [Issue #339](https://github.com/Interlisp/medley/issues/339)
-* Review issues, prs
-* organizational 
-* recruiting, communication
+* Ongoing
+  * Review issues, prs
+  * organizational 
+  * recruiting, communication
 
