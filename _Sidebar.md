@@ -1,4 +1,3 @@
-In this Wiki:
 [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
 
 [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
@@ -11,7 +10,7 @@ In this Wiki:
   * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
 
 ------
-[Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
+Guest Book [Add your name](https://github.com/Interlisp/medley/wiki/Guest-Book)
 ------
 Experiments:
 * [Running without pinning CPU](https://github.com/Interlisp/medley/wiki/How-to-Run-Medley-without-pinning-the-CPU)
