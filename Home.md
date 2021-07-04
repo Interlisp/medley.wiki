@@ -4,6 +4,7 @@
 1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+4. [Ongoing projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects) What are we up to?
 
 Other ways you can find out more (and communicate with others)
 
