@@ -6,6 +6,7 @@ please add any agenda items you would like to discuss.
 ## Agenda 5 July 2021
 
 [Project Organization](https://github.com/Interlisp/medley/wiki/Ongoing-projects-Medley-Interlisp-Project)
+in reverse order
 
 ## Agenda 28 Jun 2021
 
