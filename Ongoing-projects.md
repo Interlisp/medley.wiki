@@ -20,6 +20,7 @@ My hope is to use this to plan meeting agendas.
 [Issue #226](https://github.com/Interlisp/medley/issues/226) 
 * EOL default [Issue #2](https://github.com/Interlisp/medley/issues/2)
 * Unicode (see rmk 6/28/2021 0:30) Issue [313](https://github.com/Interlisp/medley/issues/313) and [Issue#100](https://github.com/Interlisp/medley/issues/100)
+  * Modern fonts
 * Repo size [Discussion #102](https://github.com/Interlisp/medley/discussions/102)
 * CLtL2/ANSI [Issue #5](https://github.com/Interlisp/medley/issues/5) [Discussion #280](https://github.com/Interlisp/medley/discussions/280)
 * Lispusers & applications [Issue #7](https://github.com/Interlisp/medley/issues/7)
