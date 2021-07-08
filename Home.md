@@ -14,8 +14,9 @@ Other ways you can find out more (and communicate with others)
  (To change the website, go [Here](https://github.com/interlisp/interlisp.github.io).)
 
 
-The web site serves various documents in PDF:
+The [website](https://interlisp.org) serves various documents in PDF:
 
+* [Xerox Common Lisp Implementation Notes](https://interlisp.org/docs/cl-impl-notes.pdf), Lyric 1987. 
 * 🔥[INTERLISP The Language And Its Usage](https://interlisp.org/docs/Interlisp-language-usage-sk.pdf). (1986 book by Stephen H. Kaisler).
 * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
 * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
