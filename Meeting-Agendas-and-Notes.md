@@ -3,6 +3,10 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 12 July 2021
+
+I'd like to talk about overall project goals in relationship to [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
+
 ## Agenda 5 July 2021
 
 [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
