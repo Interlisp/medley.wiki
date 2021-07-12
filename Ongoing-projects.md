@@ -1,4 +1,6 @@
-My hope is to use this to plan meeting agendas.  
+These should represent all tasks that people have volunteered for, and link them to issues or discussions and overall project goals.
+
+If there are things missing, please add them (and submit issues as needed).
 
 * [maiko](https://github.com/Interlisp/medley/labels/maiko) issues
   * Stack overflow mv return bug [issue #19](https://github.com/Interlisp/medley/issues/19) 
