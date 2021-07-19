@@ -3,6 +3,23 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 19 July 2021
+
+
+• 30 minutes
+ topics important for filing for 501c3 articles of incorporation
+
+1. brainstorming a list of possible organizational goals. I imagine this as a “brainstorming” session where we collect ideas.
+It’s important to have a broad purpose statement to allow flexibility but specific enough to attract volunteers and donations.
+Consolidation, evaluation, and pruning will come later. The ideas should be expressed in terms suitable for filing for non-profit status.
+See [Medley Interlisp Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit#heading=h.8pdelledleut) and [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects) for inspiration.
+2. Av list of ideas for the organization name.
+
+I will record the session but it would be wonderful if someone could take notes (setting up a google document we all could connect to)
+
+•	30 minutes round table: status, plans, blockers
+
+
 ## Agenda 12 July 2021
 
 I'd like to talk about overall project goals in relationship to [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
