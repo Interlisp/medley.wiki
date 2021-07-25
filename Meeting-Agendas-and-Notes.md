@@ -3,6 +3,13 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 26 July 2021
+* DOSBox / uploads
+* Ron’s IO changes https://github.com/Interlisp/medley/pull/348
+* Project goals & bylaws (TBA)
+
+
+
 ## Agenda 19 July 2021
 
 
