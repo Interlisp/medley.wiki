@@ -159,6 +159,6 @@ If a workflow contains multiple jobs, the default action of the runner is to exe
 
 ## References
 
-[Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
-[Workflow Syntax](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
-[Checkout Version 2](https://github.com/actions/checkout)
+[Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)  
+[Workflow Syntax](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)  
+[Checkout Version 2](https://github.com/actions/checkout)  
