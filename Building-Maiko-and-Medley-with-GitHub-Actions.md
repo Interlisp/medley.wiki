@@ -8,9 +8,9 @@ GitHub defines a workflow as:
 
 Both repositories use the same essential workflow.
 
-One workflow builds Maiko for the supported architectures, packages the executables into a Docker image which is then stored in DockerHub.   A second workflow constructs a Docker image that contains everything needed to run the Medley release of InterLisp and stores this image to DockerHub.
+One workflow builds Maiko for the supported architectures, packages the executables into a Docker image which is then stored in DockerHub.   A second workflow constructs a Docker image that contains everything needed to run the Medley release of Interlisp and stores this image to DockerHub.
 
-The resulting InterLisp Medley image can then be pulled from DockerHub giving the user an easy way of installing and starting to use InterLisp.
+The resulting Interlisp Medley image can then be pulled from DockerHub giving the user an easy way of installing and starting to use Interlisp.
 
 The remainder of this document describes the GitHub workflow process.  It describes the specific design of the workflow for Maiko and Medley.  The overall design of the GitHub workflow will first be described.  Next the configuration of the `yml` file used to encode the workflow is discussed.  Lastly, the `Dockerfile` that describes how to construct the Docker image that is described.
 
