@@ -10,7 +10,7 @@
   * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
 
 ------
-Guest Book [Add your name](https://github.com/Interlisp/medley/wiki/Guest-Book)
+[Guest Book (add your name)](https://github.com/Interlisp/medley/wiki/Guest-Book)
 ------
 
 Experiments:
