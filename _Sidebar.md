@@ -15,5 +15,5 @@ Guest Book [Add your name](https://github.com/Interlisp/medley/wiki/Guest-Book)
 
 Experiments:
 * [Running without pinning CPU](https://github.com/Interlisp/medley/wiki/How-to-Run-Medley-without-pinning-the-CPU)
-*  * [Build Maiko and Medley with GitHub Actions](https://github.com/Interlisp/medley/wiki/Building-Maiko-and-Medley-with-GitHub-Actions)
+* [Build Maiko and Medley with GitHub Actions](https://github.com/Interlisp/medley/wiki/Building-Maiko-and-Medley-with-GitHub-Actions)
 * [Running with Docker](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-with-Docker)
