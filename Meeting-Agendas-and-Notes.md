@@ -7,6 +7,9 @@ please add any agenda items you would like to discuss.
 
 * Testing -- how to make test cases for changes
 * Git commit quality and separability
+* Recent PR merges
+* maintenance workflow
+
 
 
 ## Agenda 26 July 2021
