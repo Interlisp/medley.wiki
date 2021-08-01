@@ -1,3 +1,4 @@
+_Note: still in preparation_
 ## Introduction
 
 This document describes the GitHub workflow used by the Maiko and Medley repositories to build new Docker containers when commits are pushed to the master branch of either repository.
