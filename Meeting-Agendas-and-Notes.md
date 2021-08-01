@@ -3,6 +3,12 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 2 August 2021
+
+* Testing -- how to make test cases for changes
+* Git commit quality and separability
+
+
 ## Agenda 26 July 2021
 * DOSBox / uploads
 * Ron’s IO changes https://github.com/Interlisp/medley/pull/348
