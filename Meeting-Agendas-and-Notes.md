@@ -9,8 +9,7 @@ please add any agenda items you would like to discuss.
 * Git commit quality and separability
 * Recent PR merges
 * [maintenance workflow](https://github.com/Interlisp/medley/wiki/How-to-avoid-massive-PRs-when-developing-Medley-Interlisp)
-
-
+* Simplify process of obtaining new releases (mjd)
 
 ## Agenda 26 July 2021
 * DOSBox / uploads
