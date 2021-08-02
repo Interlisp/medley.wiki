@@ -1,5 +1,7 @@
 For review
 
+
+
 1. Select an Issue to work on
   * If there isn't an issue, make one
 2. (desktop) switch to `master` branch in `medley` repo
@@ -19,6 +21,11 @@ For review
    * If you fixed the issue, include "fixes `#`NNN" in the PR explanation. Otherwise include "See `#`NNN".
 
 Notes:
+* If you're working in a branch and discover a file you want to commit independently, then
+1. Commit current branch
+2. *  switch to master branch, Command `git checkout master`
+3. checkout the file into this new branch `git checkout BRANCHNAME -- file file.LCOM file.TEDIT`
+4. TBA
 * Steps 4-6 can be repeated
 * If you need previous fixes to be there, then at step 1, either
    * Wait for them to be merged
