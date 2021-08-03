@@ -3,8 +3,9 @@ Please add or expand these.
 In no particular order
 
 * caps lock default
-* Explicit encoding
+* Explicit encoding :format, unicode support
 * default hex in printcode
 * filing.enumeration.depth for DSK
+
 * ...
 
