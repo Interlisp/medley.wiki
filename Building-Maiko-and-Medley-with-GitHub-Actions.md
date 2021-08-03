@@ -1,4 +1,15 @@
 _Note: still in preparation_
+
+##### Table of Contents
+[Introduction](#introduction)  
+[GitHub Build Process Overview](#github-build-process-overview)  
+[GitHub Actions](#github-actions)  
+[Dockerfiles](#dockerfiles)  
+[Maiko](#maiko)  
+[Medley](#medley)  
+[Local Testing and Validation of Workflows](local-testing-and-validation-of-of-workflows)  
+[References](#references)  
+
 ## Introduction
 
 This document describes the GitHub workflow used by the Maiko and Medley repositories to build new Docker containers when commits are pushed to the master branch of either repository.
