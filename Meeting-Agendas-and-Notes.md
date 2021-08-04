@@ -6,7 +6,8 @@ please add any agenda items you would like to discuss.
 ## Agenda 9 August 2021
 
 * Notecards in the Cloud with Docker (@fhalasz)
-* Reviewing older Issues (@masinter)
+* Reviewing open Issues (@masinter)
+* Organizational partners 
 
 ## Agenda 2 August 2021
 
