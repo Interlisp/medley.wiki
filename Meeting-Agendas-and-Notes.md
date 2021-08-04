@@ -3,6 +3,11 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 9 August 2021
+
+* Notecards in the Cloud with Docker (@fhalasz)
+* Reviewing older Issues (@masinter)
+
 ## Agenda 2 August 2021
 
 * Testing -- how to make test cases for changes
