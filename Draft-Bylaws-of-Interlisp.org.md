@@ -1,4 +1,4 @@
-notes by SKaisler 
+notes by SKaisler; see [partners](https://github.com/Interlisp/medley/wiki/Possible-organizational-partners)
 
 ***
 
