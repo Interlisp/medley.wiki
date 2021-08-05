@@ -6,15 +6,15 @@ notes by SKaisler; see [partners](https://github.com/Interlisp/medley/wiki/Possi
 ## Draft Bylaws
 ## July 2021
 
-Interlisp.org is a non-profit organization formed in 2021 and is incorporated in <State> It exists for the purpose of promoting the use and enhancement of Interlisp-Medley, associated applications and packages and its adaptation to modern computing systems as a modern programming environment (ecosystem?). The primary objectives of Interlisp.org and its administrative procedures are set forth in the following sections.
+Interlisp.org is a non-profit organization formed in 2021 and is incorporated in \<State\> It exists for the purpose of promoting the use and enhancement of Interlisp-Medley, associated applications and packages and its adaptation to modern computing systems as a modern programming environment (ecosystem?). The primary objectives of Interlisp.org and its administrative procedures are set forth in the following sections.
 
-Interlisp.org has licensed the source code, applications, packages, and other material from Venue, a California Corporation. <put some words here about this license>
+Interlisp.org has licensed the source code, applications, packages, and other material from Venue, a California Corporation. _\<put some words here about this license\>_
 
-Interlisp.org makes available to the general public selected binary modules and source code packages through GitHub with a <subordinate license?>.
+Interlisp.org makes available to the general public selected binary modules and source code packages through GitHub with a \<subordinate license?\>.
 
 # Article 1: Name
 
-The name of the organization shall be "Interlisp.org", a duly registered non-profit corporation the state of <State>.
+The name of the organization shall be "Interlisp.org", a duly registered non-profit corporation the state of \<State\>.
 
 # Article II Purpose
 
@@ -39,7 +39,7 @@ Regular members of the corporation shall have all the rights and privileges spec
 
 ## Section II: Joining
 
-Individuals may apply to join the corporation upon application to the Board of Directors. The Board of Directors shall consider candidates for membership based on a personal statement submitted by the candidate at the time of application. Upon approval by the Board of Directors of the candidate&#39;s application and the candidates meeting all financial obligations as established by the Board of Directors, the Secretary of the corporation shall inform the candidate of acceptance into the corporation.
+Individuals may apply to join the corporation upon application to the Board of Directors. The Board of Directors shall consider candidates for membership based on a personal statement submitted by the candidate at the time of application. Upon approval by the Board of Directors of the candidate's application and the candidates meeting all financial obligations as established by the Board of Directors, the Secretary of the corporation shall inform the candidate of acceptance into the corporation.
 
 ## Section III: Membership Termination
 
@@ -51,9 +51,9 @@ A member in good standing is an individual who has met all applicable financial 
 
 # Article IV: Officers of the Corporation
 
-The officers of the corporation shall be: General Manager, Deputy General Manager, Secretary, Treasurer, and Chief Scientist. These offices together shall constitute the Board of Directors of the corporation. The General Manager, Deputy General Manager, and Treasurer shall have signatory authority over any financial accounts maintained by the organization. The Board of Directors is authorized to act upon all business of the corporation and shall authorize and direct any disbursements made from the corporation&#39;s financial accounts in the interests of the corporation.
+The officers of the corporation shall be: General Manager, Deputy General Manager, Secretary, Treasurer, and Chief Scientist. These offices together shall constitute the Board of Directors of the corporation. The General Manager, Deputy General Manager, and Treasurer shall have signatory authority over any financial accounts maintained by the organization. The Board of Directors is authorized to act upon all business of the corporation and shall authorize and direct any disbursements made from the corporation's financial accounts in the interests of the corporation.
 
-_<<Shall we require two signatures for any disbursement?>>_
+_<<Shall we require two signatures for any disbursement?\>_
 
 ## Section I: Board of Directors
 
@@ -166,11 +166,11 @@ The corporation may be dissolved for any reason upon the affirmative vote of a (
 
 The order for priority for disposition of corporation assets shall be as follows:
 
-### A. Pay any outstanding liabilities incurred by the corporation;
+- A. Pay any outstanding liabilities incurred by the corporation;
 
-### B. Establish a reserves for unmatured or contingent liabilities as determines by the Board of Directors;
+- B. Establish a reserves for unmatured or contingent liabilities as determines by the Board of Directors;
 
-### C. Remaining assets shall be donated to one or more non-profit organizations as designated by the Board of Directors, with preference given to those organizations focused on the history of computing.
+- C. Remaining assets shall be donated to one or more non-profit organizations as designated by the Board of Directors, with preference given to those organizations focused on the history of computing.
 
 ## Section IV: Liquidation
 
