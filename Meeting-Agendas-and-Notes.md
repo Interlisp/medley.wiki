@@ -6,8 +6,10 @@ please add any agenda items you would like to discuss.
 ## Agenda 9 August 2021
 
 * Notecards in the Cloud with Docker (@fhalasz)
-* Reviewing open Issues (@masinter)
-* Organizational partners 
+* [Reviewing open Issues](https://github.com/Interlisp/medley/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
+* [Testing strategy](https://github.com/Interlisp/medley/issues/373)
+* [Organizational partners](https://github.com/Interlisp/medley/wiki/Possible-organizational-partners)
+ 
 
 ## Agenda 2 August 2021
 
