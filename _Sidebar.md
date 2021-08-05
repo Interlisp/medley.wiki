@@ -9,9 +9,11 @@
 * [Using](https://github.com/Interlisp/medley/wiki/Using-Medley-Interlisp)
   * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
 
-------
+***
+
 [Guest Book (add your name)](https://github.com/Interlisp/medley/wiki/Guest-Book)
-------
+
+***
 
 Experiments:
 * [Running without pinning CPU](https://github.com/Interlisp/medley/wiki/How-to-Run-Medley-without-pinning-the-CPU)
