@@ -1,0 +1,37 @@
+For 9 Aut 21 discussion
+
+“Get more organization for the project”; allow us to take donations, sponsor workshops, hire some consultants for projects and issues with no volunteers, get advice from interested people that a ‘board of directors’ would be a model. 
+
+These are not exclusive
+
+## [SPI Inc](https://www.spi-inc.org/projects/services/). 
+
+* SPI takes 5% of donations for administrative overhead
+* Easy to set up
+* Used by many open-source projects
+
+## [Software Preservation Network](https://www.softwarepreservationnetwork.org/about/)
+* Membership of (mainly non-profit) organizations
+* We might partner with one or more of their members
+* Membership is either $5K/year or $4k/year (which offers more?)
+* Hosts [Emulation as a Service infrastructure](https://www.softwarepreservationnetwork.org/emulation-as-a-service-infrastructure/), which Medley could fit into
+
+## [Computer History Museum]
+* PARC gave a grant to CHM of software collection
+* hosts Smalltalk Zoo
+* offered to record history interview
+* our ambitions for future Medley might exceed the scope of what would constitute “computer history” within their focus areas (History of AI, History of Web)
+* SPN member
+
+## Universities: Stanford, RIT, GWU, Harvard
+* Prefer SPN/EaaSi members?
+* Alma Matter or current affiliation of project members
+
+## [LFG (Lexical Functional Grammar) group](https://ling.sprachwiss.uni-konstanz.de/pages/home/lfg/ilfga/constitution.html)
+* Set up to allow tax-deductable donations for student traven to conferences
+* LFG is a primary group keeping medley alive
+
+## Internet Archive
+* MAME 
+
+
