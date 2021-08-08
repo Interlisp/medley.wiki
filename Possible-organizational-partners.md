@@ -12,6 +12,7 @@ We also explored other possibilities for some of those objectives. These are not
 * SPI takes 5% of donations for administrative overhead
 * Easy to set up
 * Used by many open-source projects
+* initiated discussion with them
 
 ## [Software Preservation Network](https://www.softwarepreservationnetwork.org/about/)
 * Membership of (mainly non-profit) organizations
