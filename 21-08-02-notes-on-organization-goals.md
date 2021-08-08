@@ -44,24 +44,24 @@ lisps. (joke)
 Other activities that should be possible (not in Charter or Bylaws
 but listed to make sure they aren't excluded):
 * Preparing documentation, tutorials, demos
-   * Purchase software to accomplish
-   * Offer Raspberry Pi kit for maker projects
-   * Host a Interlisp get-together of users and implementers
-   * Work with Computer History groups to enable access by archivists
-   * Develop Interlisp-style "residential" programming for today's "DevOps" settings, currently wired together with scripts.
+* Purchase software to accomplish
+* Offer Raspberry Pi kit for maker projects
+* Host a Interlisp get-together of users and implementers
+* Work with Computer History groups to enable access by archivists
+* Develop Interlisp-style "residential" programming for today's "DevOps" settings, currently wired together with scripts.
    
 Please review; please add to this list if there are things you
 want to make sure aren't ruled out.
 
-I think this will help out in our discussions with potential
+This will help out in our discussions with potential
 partners.
 
-Work with computer history organizations to preserve
+* Work with computer history organizations to preserve
 the history and application of lisp systems and applications and
-then support students through internships to work on lisp projects
+* support students through internships to work on lisp projects
 under our guidance.
 
-Interlisp was and maybe still a kind of leading residential programming
+* Interlisp was and maybe still a kind of leading residential programming
 environment.
 
 * create a laboratory for other people to explore those kinds of
