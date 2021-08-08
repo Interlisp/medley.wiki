@@ -32,8 +32,8 @@ We also explored other possibilities for some of those objectives. These are not
 * Alma Matter or current affiliation of project members
 
 ## [LFG (Lexical Functional Grammar) group](https://ling.sprachwiss.uni-konstanz.de/pages/home/lfg/ilfga/constitution.html)
-* Set up to allow tax-deductable donations for student traven to conferences
-* LFG is a primary group keeping medley alive
+* Set up to allow tax-deductable donations for student travel to conferences
+* LFG is a primary group keeping Medley alive
 
 ## Internet Archive
 * MAME 
