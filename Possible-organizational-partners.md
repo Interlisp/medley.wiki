@@ -19,7 +19,7 @@ We also explored other possibilities for some of those objectives. These are not
 * Membership is either $5K/year or $4k/year (which offers more?)
 * Hosts [Emulation as a Service infrastructure](https://www.softwarepreservationnetwork.org/emulation-as-a-service-infrastructure/), which Medley could fit into
 
-## [Computer History Museum]
+## [Computer History Museum](https://computerhistory.org/)
 * PARC gave a grant to CHM of software collection
 * hosts Smalltalk Zoo
 * offered to record history interview
