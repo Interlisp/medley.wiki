@@ -10,8 +10,7 @@ correlates the projects to the objectives.
 This should be in the form that would be suitable for the statement of
 purpose when forming a non-profit company in California even if we
 don't do that.
-
-Notes from 2 Aug 21 discussion
+ 
 
 Name: Interlisp.org
   the domain is registered, it's about Interlisp, it's not-for-profit (no 501c3 status required for .org). Some discussion about "Interlisp Foundation" or "Interlisp Consortium".
