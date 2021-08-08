@@ -1,6 +1,5 @@
-# Notes from 2 Aug 21 meeting on 'organizational goals'
 
-It would useful for new people coming in to have a clear concise definition of what it is we're trying to do.ñ
+It would useful for new people coming in to have a clear concise definition of what it is we're trying to do.
 
 We have Issues and Tasks and Discussions and the Individual goals,
 but not a clear overall set of goals for the group.
