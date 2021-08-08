@@ -29,7 +29,7 @@ We also explored other possibilities for some of those objectives. These are not
 
 ## Universities: Stanford, RIT, GWU, Harvard
 * Prefer SPN/EaaSi members?
-* Alma Matter or current affiliation of project members
+* Alma Mater or current affiliation of project members
 
 ## [LFG (Lexical Functional Grammar) group](https://ling.sprachwiss.uni-konstanz.de/pages/home/lfg/ilfga/constitution.html)
 * Set up to allow tax-deductable donations for student travel to conferences
