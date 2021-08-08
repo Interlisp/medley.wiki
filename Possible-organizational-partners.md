@@ -2,7 +2,7 @@ For 9 Aut 21 discussion
 
 “Get more organization for the project”; allow us to take donations, sponsor workshops, hire some consultants for projects and issues with insufficient volunteers, buy better support from GitHub, Zoom, hire a historian or a videographer.
 
-We talked about [starting a non-profit](https://youtu.be/q1tyOhjySNs) 2 Aug 21 and Steve drafted some [bylaws for discussion](https://github.com/Interlisp/medley/wiki/Draft-Bylaws-of-Interlisp.org).
+We talked about [starting a non-profit](https://youtu.be/q1tyOhjySNs) 2 Aug 21. Here is an [edited summary of the transcript](https://github.com/Interlisp/medley/wiki/21-08-02-notes-on-organization-goals). Steve drafted some [bylaws for discussion](.https://github.com/Interlisp/medley/wiki/Draft-Bylaws-of-Interlisp.org).
 Having a Board of Directors would structure getting advice and clarifying objectives.
 
 We also explored other possibilities for some of those objectives. These are not exclusive. 
