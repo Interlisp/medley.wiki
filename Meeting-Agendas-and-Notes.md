@@ -3,6 +3,11 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 16 August 2021
+
+* Round table news
+* Tracking down (bug 407)[https://github.com/Interlisp/medley/issues/407)
+
 ## Agenda 9 August 2021
 
 * Notecards in the Cloud with Docker (@fhalasz)
