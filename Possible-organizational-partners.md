@@ -38,4 +38,8 @@ We also explored other possibilities for some of those objectives. These are not
 ## Internet Archive
 * MAME 
 
+## [Software Heritage](https://www.softwareheritage.org/)
+* UNESCO sponsored activity to collect and archive software
+* Longer term focus claims are on reproducibility of software artifacts, however it doesn't appear that much effort has occurred in this area
+
 
