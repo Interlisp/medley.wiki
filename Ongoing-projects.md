@@ -7,6 +7,7 @@ If there are things missing, please add them (and submit issues as needed).
   * running without interrupt on X [issue #103](https://github.com/Interlisp/medley/issues/103)
   * running without CPU pinning [issue #33](https://github.com/Interlisp/medley/issues/33)
 * Release environment
+   * In browser via cloud / Xarc 
    * native windows
    * run in a browser with WebASM [Issue #40](https://github.com/Interlisp/medley/issues/40)
    * bigger screen bitmap [Issue #39](https://github.com/Interlisp/medley/issues/39)
