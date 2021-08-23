@@ -3,10 +3,20 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 23 August 2021
+
+* Review of [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
+
+before we dive into other topics, including:
+  * *.TEDIT to PDF for all medley / envos repos
+  * envos repo reorg / undo cr/lf transform
+  * tests and benchmarks
+
+
 ## Agenda 16 August 2021
 
 * Round table news
-* Tracking down (bug 407)[https://github.com/Interlisp/medley/issues/407)
+* Tracking down [bug 407](https://github.com/Interlisp/medley/issues/407)
 
 ## Agenda 9 August 2021
 
