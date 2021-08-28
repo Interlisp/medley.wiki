@@ -3,6 +3,11 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 
+## Agenda 30 August 2021
+
+* loadups, releases, GitHub automation, Notecards configuration
+
+
 ## Agenda 23 August 2021
 
 * Review of [Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
