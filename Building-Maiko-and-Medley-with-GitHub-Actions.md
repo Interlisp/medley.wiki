@@ -163,9 +163,117 @@ If a workflow contains multiple jobs, the default action of the runner is to exe
 
 ## Dockerfiles
 
+A Dockerfile represents the set of commands that are needed to build an image.  The GitHub action described above creates the build environment required to execute the commands within the Dockerfile.
+
 ### Maiko
 
+The primary purpose of the Maiko Dockerfile is to build the Maiko executable and provision the resulting Docker image with the tools required to run Medley.
+ 
+The Dockerfile starts building the Maiko image from a Ubuntu image:
+
+ ```bash
+FROM ubuntu:focal
+```
+
+It then adds some labeling information to the image, information which helps identify the image and differentiate it from other Maiko image versions:
+
+```bash
+ARG BUILD_DATE
+LABEL name="Maiko"
+LABEL description="Virtual machine for Interlisp Medley"
+LABEL url="https://github.com/Interlisp/maiko"
+LABEL build-time=$BUILD_DATE
+```
+
+Next the tools needed to build Maiko are installed:
+
+```bash
+RUN apt-get update && apt-get install -y make clang libx11-dev gcc x11vnc xvfb
+```
+
+The tools required to build Maiko are:
+ - Make
+ - C compiler
+ - libx11 libraries
+
+*Verify which tools and libraries can be removed:*
+ - *gcc*
+ - *x11vnc*
+ - *xvfg*
+
+Once the image is prepared, the Maiko source files are copied in, any old executable files are removed and the Maiko engine is rebuild.
+
+```bash
+COPY --chown=nonroot:nonroot . /app/maiko
+RUN rm -rf /app/maiko/linux*
+
+WORKDIR /app/maiko/bin
+RUN ./makeright x
+
+RUN rm -rf /app/maiko/inc /app/maiko/include /app/maiko/src
+```
+
+The `makeright` script is used to build Maiko.  Once built, unneeded files are removed.
+
+The completed Maiko image is then pushed to DockerHub.
+
+
 ### Medley
+
+The Medley Dockerfile starts by verifying that the local Maiko image, if it exists, is the latest image.  If not, or if a Maiko image is not present, it pulls the latest Maiko image from DockerHub:
+
+```bash
+FROM interlisp/maiko:latest
+```
+
+Add in labeling information:
+
+```bash
+ARG BUILD_DATE
+LABEL name="Medley"
+LABEL description="The Medley Interlisp environment"
+LABEL url="https://github.com/Interlisp/medley"
+LABEL build-time=$BUILD_DATE
+```
+
+Install a VNC server:
+
+```bash
+RUN apt-get update && apt-get install -y tightvncserver
+```
+
+Expose port 5900, we use it for vnc:
+
+```bash
+EXPOSE 5900
+```
+
+Currently the Dockerfile construction takes a brute force approach to installing the needed `Medley` files, it does a bulk copy of everything into the `/app/medley` directory:
+
+```bash
+COPY . /app/medley
+```
+
+Set the working directory:
+
+```bash
+WORKDIR /app/medley
+```
+
+Create a user named __medley__ and set it to the current user.
+
+```bash
+RUN adduser --disabled-password --gecos "" medley
+USER medley
+```
+Set up the entry point, defining the Medley image's start up actions.  In t his case we set the User to medley, startup vnc, add maiko to the path and startup medley.
+
+```bash
+ENTRYPOINT USER=medley Xvnc -geometry 1280x720 :0 & DISPLAY=:0 PATH="/app/maiko:$PATH" ./run-medley -full -g 1280x720 -sc 1280x720
+```
+
+The completed Docker image is then pushed to DockerHub and ready to be used.
+
 
 ## Local Testing and validation of workflows
 
