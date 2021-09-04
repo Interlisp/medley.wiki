@@ -2,6 +2,7 @@ Every Monday 10:30am PT
 Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
+[Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) are not public, contact @masinter for access.
 
 ## Agenda 30 August 2021
 
