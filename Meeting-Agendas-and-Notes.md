@@ -4,6 +4,15 @@ Zoom ID: 408 332 4290
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) are not public, contact @masinter for access.
 
+## Agenda 6 September 2021
+
+Labor Day (US Holiday); attendance uncertain. Let's do a "round table" of brief status reports. 
+* Interlisp.Org Inc -- progress
+* Zotero bibliography
+* Releases
+* Documentation - FAQ?
+* Fonts (sigh)
+
 ## Agenda 30 August 2021
 
 * loadups, releases, GitHub automation, Notecards configuration
