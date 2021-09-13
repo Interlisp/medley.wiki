@@ -9,10 +9,11 @@ please add any agenda items you would like to discuss.
 * Interlisp Org Inc status, Q&A
 * Zotero (Herb?)
 * Releases (Bill?)
-* Debugging sessions
+* welcome Peter
 * Envos files
 * Fonts progress
 * LispUsers 
+
 
 ## Agenda 6 September 2021
 
