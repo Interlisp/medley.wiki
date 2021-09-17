@@ -1,6 +1,8 @@
-notes by SKaisler; see [partners](https://github.com/Interlisp/medley/wiki/Possible-organizational-partners)
+_We didn't use these bylaws, see [InterlispOrg Inc](https://github.com/Interlisp/medley/wiki/InterlispOrg-Inc) for more details._
 
 ***
+
+notes by SKaisler; see [partners](https://github.com/Interlisp/medley/wiki/Possible-organizational-partners)
 
 # Interlisp.org
 ## Draft Bylaws
