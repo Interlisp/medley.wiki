@@ -202,7 +202,22 @@ This week, we will (hopefully) see John Vittal and Steve Kaisler (who joined us 
    * Loadups, releases
    * defaults for printing
 
-   
+### Agenda 8 March 2021
+* As usual, what have you been up to? (Status and Plans)
+* Making releases: 
+* Visibility
+* workflow on duplicate function removal (how to make each a PR)
+
+## Agemda 22 Feb 2021
+Topics I have for tomorrow
+* Experimenting with loading all of sysfiles 
+* Cleaning out "dead wood" in the Lisp code
+
+regular features:
+* recent bug reports
+* round table
+
+
 
 ### **Agenda 25 Jan 2021**
 - Recent documentation updates (READMEs, Wiki) and plans
