@@ -217,7 +217,14 @@ regular features:
 * recent bug reports
 * round table
 
+### Agenda 15 Feb 21
+* Round table news & plans
+* Configuration vs. Documentation (Masterscope & DInfo, Match, fonts)
+* making the init and loadup review
+* * reviewing the PR #187
+* * debugging and analysis techniques
 
+meeting recorded but available for 1 week on request
 
 ### **Agenda 25 Jan 2021**
 - Recent documentation updates (READMEs, Wiki) and plans
