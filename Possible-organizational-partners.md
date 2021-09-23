@@ -1,4 +1,7 @@
-For 9 Aut 21 discussion
+# News 22 Sep 21: [InterlispOrg Inc formed](https://github.com/Interlisp/medley/wiki/InterlispOrg-Inc)
+
+
+# For 9 Aut 21 discussion
 
 “Get more organization for the project”; allow us to take donations, sponsor workshops, hire some consultants for projects and issues with insufficient volunteers, buy better support from GitHub, Zoom, hire a historian or a videographer.
 
