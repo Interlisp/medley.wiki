@@ -4,10 +4,25 @@ Zoom ID: 408 332 4290
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+## Agenda 27 September 2021
+
+Lots of things to talk about, that might require some preparation;
+5 minute max (each) round-table
+15 minutes each on plan for review
+
+* Documentation: 
+   * what we have (Wiki list, PDFs, Interlisp.org site)
+   * what we're working on (SK)
+   * What we need (Documentation issues, bibliography)
+* Subrs and opcode survey
+* Unicode plans (internal and external encodings)
+
+
+
 ## Agenda 20 September 2021
 
 Round-table. Save for last:
-* BACKGROUND-YIELD -> liapuaers (for now)
+* BACKGROUND-YIELD -> liapusers (for now)
  * Releases 
   * no commit of loadups => need loadups-only release
   * (dribble files? need copyall?)
