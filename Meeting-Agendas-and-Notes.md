@@ -8,9 +8,8 @@ please add any agenda items you would like to discuss.
 
 Lots of things to talk about, that might require some preparation
 
-Let's start with (5 min each max) round-table
-
-15 minutes each on plan for review
+Let's start with (5 min each max) round-table.
+Then 15 minutes each on plan for review
 
 * Documentation: 
    * what we have (Wiki list, PDFs, Interlisp.org site)
