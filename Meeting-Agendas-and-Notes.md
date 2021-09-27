@@ -6,8 +6,10 @@ please add any agenda items you would like to discuss.
 
 ## Agenda 27 September 2021
 
-Lots of things to talk about, that might require some preparation;
-5 minute max (each) round-table
+Lots of things to talk about, that might require some preparation
+
+Let's start with (5 min each max) round-table
+
 15 minutes each on plan for review
 
 * Documentation: 
@@ -16,6 +18,7 @@ Lots of things to talk about, that might require some preparation;
    * What we need (Documentation issues, bibliography)
 * Subrs and opcode survey
 * Unicode plans (internal and external encodings)
+* Releases and distributions
 
 
 
