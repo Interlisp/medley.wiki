@@ -4,6 +4,13 @@ Zoom ID: 408 332 4290
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+## Agenda 18 Oct 2021
+
+* round table: Status & plans
+* README's and release notes
+* Distributions
+
+
 ## Agenda 11 Oct 2021
 
 * Documentation (reader's guide, SK books)
