@@ -4,6 +4,17 @@ Zoom ID: 408 332 4290
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+## Agenda 25 October 2021
+
+Too much to talk about – lots is happening all at once. 
+
+* Steve has published Interlisp book 2: https://interlisp.org/211015-interlisp-book-2.pdf (will rename)
+* Peter has ported Maiko to work with SDL, a multi-platform X11 replacement, which (we hope) will allow Native windows 
+  [Add prototypical SDL support. by ecraven · Pull Request #403 · Interlisp/maiko](https://github.com/Interlisp/maiko/pr/403)
+* Frank has released http://notecards.online  using XVnc with saving of your lisp.virtualmem, sources [notecards repo](https://github.com/Interlisp/notecards)
+* Bill has released new loadup / docker / release automations [Medley actions](https://github.com/Interlisp/medley/actions)
+* Ron (wants to) give up on GitHub (maybe); integrating Git with a [lisp-based git desktop](https://github.com/Interlisp/medley/issues/536)?
+
 ## Agenda 18 Oct 2021
 
 * round table: Status & plans
