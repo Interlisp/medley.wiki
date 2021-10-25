@@ -11,6 +11,12 @@ Too much to talk about – lots is happening all at once.
 * Steve has published Interlisp book 2: https://interlisp.org/docs/2021-interlisp-book-2.pdf
 * Peter has added support for SDL, a multi-platform (Windows, Mac OS X, Linux, iOS, and Android) X11 replacement, to maiko.  SDL can be used instead of X11 as the shim to the native window system, and provides a more native feel.  
   [Add prototypical SDL support. by ecraven · Pull Request #403 · Interlisp/maiko](https://github.com/Interlisp/maiko/pr/403)
+  Open points to discuss and/or implement:
+  * Mouse button emulation (for systems that have less than three mouse buttons)
+  * Scroll bars for the entire lisp window
+  * CMake vs. makeright
+  * Make `lde` support dynamically choosing a backend
+  * Mouse cursors
 * Frank has released http://notecards.online  using XVnc with saving of your lisp.virtualmem, sources [notecards repo](https://github.com/Interlisp/notecards)
 * Bill has released new loadup / docker / release automations [Medley actions](https://github.com/Interlisp/medley/actions)
 * Ron (wants to) give up on GitHub (maybe); integrating Git with a [lisp-based git desktop](https://github.com/Interlisp/medley/issues/536)?
