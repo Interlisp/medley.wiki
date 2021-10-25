@@ -8,7 +8,7 @@ please add any agenda items you would like to discuss.
 
 Too much to talk about – lots is happening all at once. 
 
-* Steve has published Interlisp book 2: https://interlisp.org/211015-interlisp-book-2.pdf (will rename)
+* Steve has published Interlisp book 2: https://interlisp.org/2021-interlisp-book-2.pdf
 * Peter has added support for SDL, a multi-platform (Windows, Mac OS X, Linux, iOS, and Android) X11 replacement, to maiko.  SDL can be used instead of X11 as the shim to the native window system, and provides a more native feel.  
   [Add prototypical SDL support. by ecraven · Pull Request #403 · Interlisp/maiko](https://github.com/Interlisp/maiko/pr/403)
 * Frank has released http://notecards.online  using XVnc with saving of your lisp.virtualmem, sources [notecards repo](https://github.com/Interlisp/notecards)
