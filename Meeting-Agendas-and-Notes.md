@@ -18,6 +18,7 @@ Too much to talk about – lots is happening all at once.
   * CMake vs. makeright
   * Make `lde` support dynamically choosing a backend
   * Mouse cursors
+  * Warping the mouse cursor
 * Frank has released http://notecards.online  using XVnc with saving of your lisp.virtualmem, sources [notecards repo](https://github.com/Interlisp/notecards)
 * Bill has released new loadup / docker / release automations [Medley actions](https://github.com/Interlisp/medley/actions)
 * Ron (wants to) give up on GitHub (maybe); integrating Git with a [lisp-based git desktop](https://github.com/Interlisp/medley/issues/536)?
