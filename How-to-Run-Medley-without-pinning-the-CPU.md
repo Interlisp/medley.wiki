@@ -3,10 +3,7 @@ On some machine configurations, this isn't so good.
 
 Support is in the latest Maiko.
 
-Soon this will be in the standard Medley release, but until then:
- 
+Soon this will be in the standard Medley release, but until then, load BACKGROUND-YIELD.LCOM in your init.
 ```
-(DEFINEQ (BACKGROUND-YIELD (LAMBDA () (SUBRCALL YIELD 833333) (SUBRCALL CAUSE-INTERRUPT]
-(COMPILE 'BACKGROUND-YIELD)
-(NCONC1 BACKGROUNDFNS 'BACKGROUND-YIELD)
-```
+(ADDTOFILE 'BACKGROUND-YIELD 'FILES 'INIT)
+``` 
