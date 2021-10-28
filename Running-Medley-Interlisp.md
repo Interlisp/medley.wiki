@@ -1,4 +1,6 @@
-(See [Medley repo README](https://github.com/Interlisp/medley/blob/master/README.md) for up-to-date instructions.
+(See [Medley repo README](https://github.com/Interlisp/medley/#readme) for instructions on getting Medley.
+Make sure you have an X-server running to manage the Medley Interlisp display, and the DISPLAY environment variable set to point to your X-server.
+
 Running Medley can be done by typing:
 ```
 $ cd medley
@@ -11,9 +13,6 @@ Or, if you wish to start Medley up with a particular image file (SYSOUT):
 $ cd medley
 $ ./run-medley <SYSOUT-file-name>
 ```
-
-Once the system comes up, give it a few seconds to initialize.
-
 The first time the system is run it loads the system image that comes
 with the system.  When you exit the system (or "do a `SaveVM`" menu option)
 the state of your machine is saved
