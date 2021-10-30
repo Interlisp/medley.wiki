@@ -4,6 +4,10 @@ Zoom ID: 408 332 4290
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+## Agenda 1 November 2021
+We should put out a progress report of what we've done, new things or soon anticipated.
+The meeting is to talk about it. google doc ok?
+
 ## Agenda 25 October 2021
 
 Too much to talk about – lots is happening all at once. 
