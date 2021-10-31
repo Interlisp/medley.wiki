@@ -1,12 +1,13 @@
-Every Monday 10:30am PT
+Every Monday 10:00am PT
 Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
-## Agenda 1 November 2021
+## Agenda 1 November 2021 NOTE NEW MEETING TIME 
 We should put out a progress report of what we've done, new things or soon anticipated.
-The meeting is to talk about it. google doc ok?
+First annual report. In the meeting let's try [Google Docs](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY/edit?usp=sharing).
+
 
 ## Agenda 25 October 2021
 
