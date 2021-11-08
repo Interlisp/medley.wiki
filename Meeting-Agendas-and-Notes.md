@@ -3,6 +3,8 @@ Zoom ID: 408 332 4290
 
 please add any agenda items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
+## Agenda 8 November 2021
+- could mkvdate be replaced with something portable, for cross-compiling?
 
 ## Agenda 1 November 2021 NOTE NEW MEETING TIME 
 We should put out a progress report of what we've done, new things or soon anticipated.
