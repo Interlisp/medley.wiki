@@ -17,3 +17,7 @@
 * Was first introduced to the concept of structure editing by PC-Scheme. Interested in image based development, SEDIT and DEDIT
 * Generally interested in old systems/retrocomputing
 
+### @blakemcbride (Blake McBride)
+* User of LISPF4 (an Interlisp clone) since 1980; ported LISPF4 from Fortran to C
+* Deep love of the Lisp-family of languages; desire to keep Interlisp alive
+
