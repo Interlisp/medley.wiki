@@ -6,7 +6,6 @@ please add any agenda items you would like to discuss.
 
 ## Agendas 8 & 15 November 2021
 We spent both meetings reviewing the Annual Report and Round Table
-re: replacing mkvdate with something portable: what's it used for? Is it needed at all?
 
 ## Agenda 1 November 2021 NOTE NEW MEETING TIME 
 We should put out a progress report of what we've done, new things or soon anticipated.
