@@ -1,7 +1,7 @@
 ## Welcome to the Medley Interlisp Wiki!
 
-New! [2021 Medley Interlisp Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY/edit?usp=sharing).
-Also available as [PDF](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf).
+### New! [2021 Medley Interlisp Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY/edit?usp=sharing).
+### Also available as [PDF](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf).
 
 ### What's here in the Wiki?
 1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
