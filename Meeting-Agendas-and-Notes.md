@@ -1,8 +1,16 @@
 Every Monday 10:00am PT
 Zoom ID: 408 332 4290
 
-please add any agenda items you would like to discuss.
+please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
+
+## Agenda 22 Nov 2021
+* Deployment
+   * SDL status
+   * Docker build
+   * online.interlisp.com
+* Annual Report feedback
+* Documentation
 
 ## Agendas 8 & 15 November 2021
 We spent both meetings reviewing the Annual Report and Round Table
