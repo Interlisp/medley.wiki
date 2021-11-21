@@ -6,11 +6,12 @@ please add any agenda issues and other items you would like to discuss.
 
 ## Agenda 22 Nov 2021
 * Deployment
-   * SDL status
-   * Docker build
-   * online.interlisp.com
-* Annual Report feedback
-* Documentation
+   * SDL status (Peter)
+   * Docker build (Bill)
+   * online.interlisp.com (Frank)
+* git/GitHub Medley branch commi push workflow (Ron)
+   * Masterscope issue
+* Annual Report feedback (Larry)
 
 ## Agendas 8 & 15 November 2021
 We spent both meetings reviewing the Annual Report and Round Table
