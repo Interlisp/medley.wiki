@@ -8,7 +8,7 @@ please add any agenda issues and other items you would like to discuss.
 * Deployment
    * SDL status (Peter)
    * Docker build (Bill)
-   * online.interlisp.com (Frank)
+   * online.interlisp.org (Frank)
 * git/GitHub Medley branch commi push workflow (Ron)
    * Masterscope issue
 * Annual Report feedback (Larry)
