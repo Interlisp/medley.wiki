@@ -4,6 +4,15 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+## Agenda 29 Nov 2021
+Other Topics?
+* mkvdate.c (was on agenda pushed to issue)
+* SDL
+* Releases (medley, maiko, docker)
+* online.interlisp.org
+* Using GitHub projects?
+* Documentation: Book 3, release notes
+
 ## Agenda 22 Nov 2021
 * Deployment
    * SDL status (Peter)
