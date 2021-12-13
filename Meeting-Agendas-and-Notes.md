@@ -5,7 +5,7 @@ please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
 ## Agenda 11 Dec 2021
-* online.interlisp.org  -- getting to a release
+* online.interlisp.org  -- getting to a (0.9) release
 * InterlispOrg Inc -- 501c3 approval
 
 ## Agenda 6 Dec 2021 
