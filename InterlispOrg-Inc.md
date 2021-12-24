@@ -1,9 +1,9 @@
-We have incorporated as a non-profit corporation in California, using a Nolo Press service.
+We have incorporated as a non-profit corporation in California.
 
-We have applied to the IRS for 501(c)3 status but have not yet gotten approval; when we do, we will apply to the California FTB for tax-free status. We have an EIN number assigned. We don't yet have a bank account. When these steps are done, we can accept donations that may be tax-deductable for the donor.
+We have been approved by the IRS for 501(c)3 status, and have applied to the California FTB for tax-free status. We have an EIN number assigned. We have a bank account. We can accept donations that may be tax-deductable for the donor. The simplest way to do so is using the GitHub Sponsor mechanism.
 
 The name of the organization is "InterlispOrg Inc" (no punctuation).
-The board of directors met and, among other things, approved bylaws (provided a Nolo service).
+The board of directors met and, among other things, approved bylaws.
 It is not a membership organization.
 
 There are three directors:
