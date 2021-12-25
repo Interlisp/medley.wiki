@@ -19,7 +19,7 @@ The [website](https://interlisp.org) serves various documents in PDF and HTML:
 * [2021 Medley Interlisp Annual Report 15 Nov 21](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf)
 * [Xerox Common Lisp Implementation Notes](https://interlisp.org/docs/cl-impl-notes.pdf), Lyric 1987. 
 * [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf). (1986 book by Stephen H. Kaisler).
-* [Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/20211015-interlisp-book-2.pdf)
+* [Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/2021-interlisp-book-2.pdf)
 * 🔥🔥🔥[Medley Interlisp: Tools and Utilities (2021)](https://interlisp.org/docs/2021-interlisp-book-3.pdf)
 * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf) and [converted to HTML](https://interlisp.org/IRM.html) 
 * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https:/interlisp.org/Primer.html)
