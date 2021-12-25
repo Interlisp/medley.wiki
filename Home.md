@@ -7,9 +7,6 @@
 3. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 4. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
-
-Other places where you can find out more (and communicate with others)
-
 ### Web site
 
 [https://interlisp.org](https://interlisp.org).
@@ -22,7 +19,7 @@ The [website](https://interlisp.org) serves various documents in PDF and HTML:
 * [Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/2021-interlisp-book-2.pdf)
 * 🔥🔥🔥[Medley Interlisp: Tools and Utilities (2021)](https://interlisp.org/docs/2021-interlisp-book-3.pdf)
 * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf) and [converted to HTML](https://interlisp.org/IRM.html) 
-* [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https:/interlisp.org/Primer.html)
+* [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https://interlisp.org/Primer.html)
 * [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf) and [converted to HTML](https://interlisp.org/SunUserGuide)
 * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
 
