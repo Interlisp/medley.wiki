@@ -1,46 +1,53 @@
 ## Welcome to the Medley Interlisp Wiki!
 
-### New! [2021 Medley Interlisp Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY/edit?usp=sharing), also as [PDF](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf).
 
 ### What's here in the Wiki?
-1. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
-2. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
-3. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
-4. [Ongoing projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects) What are we up to?
+1. 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News) (updated at least monthly)
+2. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
+3. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
+4. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
-Other ways you can find out more (and communicate with others)
+
+Other places where you can find out more (and communicate with others)
 
 ### Web site
 
 [https://interlisp.org](https://interlisp.org).
- (To change the website, go [Here](https://github.com/interlisp/interlisp.github.io).)
+ (To change the website, update [the Interlisp GitHub Pages repo](https://github.com/interlisp/interlisp.github.io).)
 
-
-The [website](https://interlisp.org) serves various documents in PDF:
-* [2021 Medley Interlisp Annual Report](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf)
+The [website](https://interlisp.org) serves various documents in PDF and HTML:
+* [2021 Medley Interlisp Annual Report 15 Nov 21](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf)
 * [Xerox Common Lisp Implementation Notes](https://interlisp.org/docs/cl-impl-notes.pdf), Lyric 1987. 
-* 🔥[INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf). (1986 book by Stephen H. Kaisler).
-* 🔥🔥[Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/20211015-interlisp-book-2.pdf)
-* [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf)
-* [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf)
-* [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf)
+* [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf). (1986 book by Stephen H. Kaisler).
+* [Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/20211015-interlisp-book-2.pdf)
+* 🔥🔥🔥[Medley Interlisp: Tools and Utilities (2021)](https://interlisp.org/docs/2021-interlisp-book-3.pdf)
+* [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf) and [converted to HTML](https://interlisp.org/IRM.html) 
+* [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https:/interlisp.org/Primer.html)
+* [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf) and [converted to HTML](https://interlisp.org/SunUserGuide)
 * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
 
-The Interlisp TEdit sources for some of the PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
+Google Drive 
+* All TEdit files in the medley repo [converted to PS and PDF](https://drive.google.com/drive/folders/1dYPlooXlQSBva9fiDB_XxHH0bDz8F5CU?usp=sharing) or as [one big searchable PDF](https://drive.google.com/file/d/1tLQ_ZcjghgVrNa4kGGZeZZSl7HsBQI0d/view?usp=sharing)
+* [Files from Envos repo converted to PDF](https://drive.google.com/drive/folders/1nCsKZP4wm2jEgiqopSZa_VGybHgJvySW?usp=sharing) also as three searchable PDFs [Envos Part 1](https://drive.google.com/file/d/1KwcjIANTQ-xJ43glzoGn-X_JdHM7dD12/view?usp=sharing),  [Envos Part 2](https://drive.google.com/file/d/1I--AkQkIHzwKDcryMtqQaG8RIoDEJMQk/view?usp=sharing), and [jds home](https://drive.google.com/file/d/1OhVsxUQYrr_qHk3-sttNsQ29yC6pdIbj/view?usp=sharing); contact @masinter for access.
+ 
+
 
 ### Zotero
-* 🔥 [Interlisp Bibliography](https://www.zotero.org/groups/2914042/interlisp/library) (under development)
+* 🔥 [Interlisp Bibliography](https://www.zotero.org/groups/2914042/interlisp/library) as Zotero Library, or [as HTML](https://interlisp.org/#Bibliography)
 
 ### In Medley Interlisp
 * Use the "man" command, or the DInfo menu when right-clicking on the background
+* There's a Internal/Library package "MAKE-PS" which hardcopies (converts to Postscript) all the `*.tedit` files in a given directory.
 
 ### From Interlisp GitHub repositories
  
 * README files in the GitHub Interlisp repositories 
   * [medley](https://github.com/Interlisp/medley/blob/master/README.md) and 
   * [maiko](https://github.com/Interlisp/maiko/blob/master/README.md) readme's.
+* The Interlisp TEdit sources for some of the PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
+
 * The Medley repository 
-  * [Issues](https://github.com/Interlisp/medley/issues)
+  * [Issues](https://github.com/Interlisp/medley/issues) and
   * [Discussions](https://github.com/Interlisp/medley/discussions)
 
 ### Mailing lists
