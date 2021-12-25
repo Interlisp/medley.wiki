@@ -1,4 +1,4 @@
-[Ongoing Projects](https://github.com/Interlisp/medley/wiki/Ongoing-projects)
+[Project News](https://github.com/Interlisp/medley/wiki/Project-News)
 
 [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
