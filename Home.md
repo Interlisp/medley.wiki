@@ -2,20 +2,17 @@
 
 
 ### What's here in the Wiki?
-1. 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News) (updated at least monthly)
-2. [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
-3. [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
-4. [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+* 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News) (updated at least monthly)
+* [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
+* [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
+* [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
-### Web site
+### Web site [https://interlisp.org](https://interlisp.org).
 
-[https://interlisp.org](https://interlisp.org).
- (To change the website, update [the Interlisp GitHub Pages repo](https://github.com/interlisp/interlisp.github.io).)
-
-The first three volumes of Interlisp books by Stephen H. Kaisler; only volume 1 was published:
-* [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf) (1986)
-* 🔥[Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/20211225-interlisp-book-2.pdf) (12/25/2021 🎄)
-* 🔥[Medley Interlisp: Tools and Utilities (2021)](https://interlisp.org/docs/2021-interlisp-book-3.pdf) (2021)
+🔥The first three volumes of Interlisp books by Stephen H. Kaisler (only volume 1 was published:
+* Volume 1: [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf) (1986)
+* Volume 2: [Medley Interlisp: The Interactive Environment](https://interlisp.org/docs/20211225-interlisp-book-2.pdf) (12/25/2021 🎄)
+* Volume 3: [Medley Interlisp: Tools and Utilities](https://interlisp.org/docs/2021-interlisp-book-3.pdf) (2021)
 
 The [website](https://interlisp.org) also serves various documents in PDF and HTML:
 * [2021 Medley Interlisp Annual Report 15 Nov 21](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf)
@@ -24,6 +21,9 @@ The [website](https://interlisp.org) also serves various documents in PDF and HT
 * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https://interlisp.org/Primer.html)
 * [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf) and [converted to HTML](https://interlisp.org/SunUserGuide)
 * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
+
+To change the website, update [the Interlisp GitHub Pages repo](https://github.com/interlisp/interlisp.github.io).
+
 
 Google Drive 
 * All TEdit files in the medley repo [converted to PS and PDF](https://drive.google.com/drive/folders/1dYPlooXlQSBva9fiDB_XxHH0bDz8F5CU?usp=sharing) or as [one big searchable PDF](https://drive.google.com/file/d/1tLQ_ZcjghgVrNa4kGGZeZZSl7HsBQI0d/view?usp=sharing)
