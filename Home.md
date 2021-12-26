@@ -9,7 +9,7 @@
 
 ### Web site [https://interlisp.org](https://interlisp.org).
 
-🔥The first three volumes of Interlisp books by Stephen H. Kaisler (only volume 1 was published:
+🔥The first three volumes of Interlisp books by Stephen H. Kaisler (only volume 1 was published):
 * Volume 1: [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf) (1986)
 * Volume 2: [Medley Interlisp: The Interactive Environment](https://interlisp.org/docs/20211225-interlisp-book-2.pdf) (12/25/2021 🎄)
 * Volume 3: [Medley Interlisp: Tools and Utilities](https://interlisp.org/docs/2021-interlisp-book-3.pdf) (2021)
