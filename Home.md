@@ -12,12 +12,14 @@
 [https://interlisp.org](https://interlisp.org).
  (To change the website, update [the Interlisp GitHub Pages repo](https://github.com/interlisp/interlisp.github.io).)
 
-The [website](https://interlisp.org) serves various documents in PDF and HTML:
+The first three volumes of Interlisp books by Stephen H. Kaisler; only volume 1 was published:
+* [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf) (1986)
+* 🔥[Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/20211225-interlisp-book-2.pdf) (12/25/2021 🎄)
+* 🔥[Medley Interlisp: Tools and Utilities (2021)](https://interlisp.org/docs/2021-interlisp-book-3.pdf) (2021)
+
+The [website](https://interlisp.org) also serves various documents in PDF and HTML:
 * [2021 Medley Interlisp Annual Report 15 Nov 21](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf)
 * [Xerox Common Lisp Implementation Notes](https://interlisp.org/docs/cl-impl-notes.pdf), Lyric 1987. 
-* [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf). (1986 book by Stephen H. Kaisler).
-* [Medley Interlisp: The Interactive Environment (2021)](https://interlisp.org/docs/2021-interlisp-book-2.pdf)
-* 🔥🔥🔥[Medley Interlisp: Tools and Utilities (2021)](https://interlisp.org/docs/2021-interlisp-book-3.pdf)
 * [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf) and [converted to HTML](https://interlisp.org/IRM.html) 
 * [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https://interlisp.org/Primer.html)
 * [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf) and [converted to HTML](https://interlisp.org/SunUserGuide)
