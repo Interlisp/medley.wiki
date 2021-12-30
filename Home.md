@@ -28,8 +28,6 @@ To change the website, update [the Interlisp GitHub Pages repo](https://github.c
 Google Drive 
 * All TEdit files in the medley repo [converted to PS and PDF](https://drive.google.com/drive/folders/1dYPlooXlQSBva9fiDB_XxHH0bDz8F5CU?usp=sharing) or as [one big searchable PDF](https://drive.google.com/file/d/1tLQ_ZcjghgVrNa4kGGZeZZSl7HsBQI0d/view?usp=sharing)
 * [Files from Envos repo converted to PDF](https://drive.google.com/drive/folders/1nCsKZP4wm2jEgiqopSZa_VGybHgJvySW?usp=sharing) also as three searchable PDFs [Envos Part 1](https://drive.google.com/file/d/1KwcjIANTQ-xJ43glzoGn-X_JdHM7dD12/view?usp=sharing),  [Envos Part 2](https://drive.google.com/file/d/1I--AkQkIHzwKDcryMtqQaG8RIoDEJMQk/view?usp=sharing), and [jds home](https://drive.google.com/file/d/1OhVsxUQYrr_qHk3-sttNsQ29yC6pdIbj/view?usp=sharing); contact @masinter for access.
- 
-
 
 ### Zotero
 * 🔥 [Interlisp Bibliography](https://www.zotero.org/groups/2914042/interlisp/library) as Zotero Library, or [as HTML](https://interlisp.org/#Bibliography)
@@ -61,8 +59,7 @@ Google Drive
 * [Medley Project Goals](https://docs.google.com/document/d/1q15mKHJt1fiFToamUacDWvw2UnUDJIaWLuuaeEUQS8k/edit?usp=sharing)
 * [Demo Plans](https://docs.google.com/document/d/1KSUBV95fKZr24Wj7c3SP5AaJ4wVoGROLwStoknIQl3w/edit?usp=sharing)
 * [Slide Presentation for LispNYC](https://docs.google.com/presentation/d/1zxemYsUmKJStUFVkqEL4j52ZS_7CNit2PAV26ndbNNE/edit#slide=id.p)
-* [LispUsers triage](https://docs.google.com/spreadsheets/d/1pn4UcS-9CgMLi_qeGZlOGGEusAKsNDKxz1XhLwQCgKw/edit#gid=0)
-
+* [LispUsers survey](https://docs.google.com/spreadsheets/d/1pn4UcS-9CgMLi_qeGZlOGGEusAKsNDKxz1XhLwQCgKw)
 ### Social media
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
 
