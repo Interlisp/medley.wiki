@@ -8,7 +8,7 @@
 * [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 * Other docs linked from the ➡️ right-hand sidebar.
 
-### Web site [https://interlisp.org](https://interlisp.org).
+### Web site [https://interlisp.org](https://interlisp.org)
 
 🔥The first three volumes of Interlisp books by Stephen H. Kaisler (only volume 1 was published):
 * Volume 1: [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf) (1986)
@@ -40,8 +40,8 @@ Google Drive
 ### From Interlisp GitHub repositories
  
 * README files in the GitHub Interlisp repositories 
-  * [medley](https://github.com/Interlisp/medley/blob/master/README.md) and 
-  * [maiko](https://github.com/Interlisp/maiko/blob/master/README.md) readme's.
+  * [medley](https://github.com/Interlisp/medley/#readme) and 
+  * [maiko](https://github.com/Interlisp/maiko/#readme) readme's.
 * The Interlisp TEdit sources for some of the PDF documents are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
 
 * The Medley repository 
