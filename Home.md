@@ -6,6 +6,7 @@
 * [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 * [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 * [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+* Other docs linked from the ➡️ right-hand sidebar.
 
 ### Web site [https://interlisp.org](https://interlisp.org).
 
@@ -34,7 +35,7 @@ Google Drive
 
 ### In Medley Interlisp
 * Use the "man" command, or the DInfo menu when right-clicking on the background
-* There's a Internal/Library package "MAKE-PS" which hardcopies (converts to Postscript) all the `*.tedit` files in a given directory.
+* There's an Internal/Library package "MAKE-PS" which hardcopies (converts to Postscript) all the `*.tedit` files in a given directory.
 
 ### From Interlisp GitHub repositories
  
@@ -60,6 +61,7 @@ Google Drive
 * [Demo Plans](https://docs.google.com/document/d/1KSUBV95fKZr24Wj7c3SP5AaJ4wVoGROLwStoknIQl3w/edit?usp=sharing)
 * [Slide Presentation for LispNYC](https://docs.google.com/presentation/d/1zxemYsUmKJStUFVkqEL4j52ZS_7CNit2PAV26ndbNNE/edit#slide=id.p)
 * [LispUsers survey](https://docs.google.com/spreadsheets/d/1pn4UcS-9CgMLi_qeGZlOGGEusAKsNDKxz1XhLwQCgKw)
+* Google photos [From 1982 AAAI](https://photos.google.com/u/1/share/AF1QipORUrk2uwraYYJVOZ2R8mH51U4n5uv30V1KJk5zvu5Pd5XtEXuXp8jg1BfwdHBHkw?pli=1&key=OGxZSU5LbXZPaTdmbnU3QmZiOTRlYnR6SDdMNUJ3)
 ### Social media
 * [Twitter @interlisp8](https://twitter.com/interlisp8)
 
