@@ -1,3 +1,5 @@
+# NOTE: The MEDLEY-INIT greet file in the Medley repository loads BACKGROUND-YIELD now, so no user action is needed.
+
 Interlisp-D was originally designed with a "busy wait" scheduler, which keeps the Lisp process busy at all times.
 On some machine configurations, this isn't so good.
 
