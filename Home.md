@@ -1,5 +1,6 @@
 ## Welcome to the Medley Interlisp Wiki!
 
+## List of Documentation
 
 ### What's here in the Wiki?
 * 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News) (updated at least monthly)
