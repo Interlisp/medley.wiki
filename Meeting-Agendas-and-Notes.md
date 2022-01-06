@@ -4,6 +4,12 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 10 Jan 2022
+* Joining SPN (as a member, a sponsor or some other relation). See [SPN membership agreement](https://www.softwarepreservationnetwork.org/wp-content/uploads/2020/06/V5-May-28-SPN-Membership-Proposal-2021.pdf).
+with [Jessica Farrell](mailto:jess.farrell@educopia.org) and [Eric Kaltman](mailto:eric.kaltman@csuci.edu)
+* Interlisp Online (hopefully Frank)
+* New User Getting Started (Bill and Steve)
+
 ### Agenda 3 Jan 2022
 Happy New Year
 * Online status
