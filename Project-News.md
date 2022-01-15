@@ -3,8 +3,8 @@ This page is for project news. Updates, by month, of news since the (11/15/21) [
 ## 1/2022 (draft in progress)
 Merry Christmas and Happy New Year
 
-* Steve's [Interlisp: ](https://interlisp.org/docs/211225-interlisp-book-2.pdf) was reformated for easier online reading.
-* Joining SPN
+* Steve's [Medley Interlisp: The Interactive Environment](https://interlisp.org/docs/20211225-interlisp-book-2.pdf) reformated for easier online reading.
+* Joining the Software Preservation Network.
 * Interlisp.online progress, changes expected
 * New User documentation
 * Still awaiting California Franchise Tax Board (FTB) to confirm exempt status (eta 4 months) 
