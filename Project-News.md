@@ -1,5 +1,15 @@
 This page is for project news. Updates, by month, of news since the (11/15/21) [Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY).
 
+## 1/2022 (draft in progress)
+Merry Christmas and Happy New Year
+
+* Steve's [Interlisp: ](https://interlisp.org/docs/211225-interlisp-book-2.pdf] was reformated for easier online reading.
+* Joining SPN
+* Interlisp.online progress, changes expected
+* New User documentation
+* Still awaiting California Franchise Tax Board (FTB) to confirm exempt status (eta 4 months) 
+* work on Lisp-based GitHub client, comparison of Lisp files
+
 ## 12/2021
 
 * [Interlisp Online](https://online.interlisp.org): Run Medley Interlisp in the cloud with just a browser. No download or install. Lower the barrier to entry. Of course, it's better to install a release on your own machine, but for the casual visitor, this is better. 
