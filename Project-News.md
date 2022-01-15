@@ -3,7 +3,7 @@ This page is for project news. Updates, by month, of news since the (11/15/21) [
 ## 1/2022 (draft in progress)
 Merry Christmas and Happy New Year
 
-* Steve's [Interlisp: ](https://interlisp.org/docs/211225-interlisp-book-2.pdf] was reformated for easier online reading.
+* Steve's [Interlisp: ](https://interlisp.org/docs/211225-interlisp-book-2.pdf) was reformated for easier online reading.
 * Joining SPN
 * Interlisp.online progress, changes expected
 * New User documentation
