@@ -4,6 +4,13 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 17 Jan 2022
+
+* [Monthly report for January](https://github.com/Interlisp/medley/wiki/Project-News)
+* Announcement to Computer History groups (Steve) see [draft](https://docs.google.com/document/d/1v9EvgNKsPTGEQf_GwQIWReuiizgCmf4Z/edit)
+* Round-table status and plans
+
+
 ### Agenda 10 Jan 2022
 Three topics; half hour each.
 
