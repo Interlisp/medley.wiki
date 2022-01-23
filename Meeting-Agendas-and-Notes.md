@@ -7,7 +7,7 @@ please add any agenda issues and other items you would like to discuss.
 ### Agenda 24 Jan 2022
 
 * PR #646 [rmk15](https://github.com/Interlisp/medley/pull/646) changes and features
-* Online and actions: recent changes
+* [actions, online, docker](https://github.com/Interlisp/medley/issues/628): recent changes
   
 ### Agenda 17 Jan 2022
 
