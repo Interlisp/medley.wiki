@@ -4,6 +4,11 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 24 Jan 2022
+
+* PR #646 [rmk15](https://github.com/Interlisp/medley/pull/646) changes and features
+* Online and actions: recent changes
+  
 ### Agenda 17 Jan 2022
 
 * [Monthly report for January](https://github.com/Interlisp/medley/wiki/Project-News)
