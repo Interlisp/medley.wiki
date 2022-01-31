@@ -3,7 +3,7 @@
 ## List of Documentation
 
 ### What's here in the Wiki?
-* 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News) (updated monthly)
+* 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News)
 * [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 * [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 * [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
