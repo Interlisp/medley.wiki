@@ -1,4 +1,4 @@
-This page is for project news. Updates, by month, of news since the (11/15/21) [Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY).
+This page is for project news. Periodic updates of news since the (11/15/21) [Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY).
 
 ## 1/2022 (draft in progress)
 Merry Christmas and Happy New Year
@@ -7,7 +7,7 @@ Merry Christmas and Happy New Year
 * Joining the Software Preservation Network.
 * Interlisp.online progress, changes expected
 * New User documentation
-* Still awaiting California Franchise Tax Board (FTB) to confirm exempt status (eta 4 months) 
+* Still awaiting California Franchise Tax Board (FTB) to confirm exempt status (ETA April) 
 * work on Lisp-based GitHub client, comparison of Lisp files
 
 ## 12/2021
