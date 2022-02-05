@@ -1,8 +1,10 @@
 ## Welcome to the Medley Interlisp Wiki!
 
-## List of Documentation
+## Documentation Links
 
-### What's here in the Wiki?
+This should be a complete list of all available documentation.
+
+### [Medley Interlisp Wiki](https://github.com/Interlisp/medley/wiki)
 * 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News)
 * [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book)
 * [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
