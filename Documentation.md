@@ -1,13 +1,13 @@
 This should have links to all available project documentation.
 The list is grouped by location (the location determines how to update it).
-Annotations 👀  needs review  🗝️ of historical interest 🔥 significant recent
+Annotations 👀  needs review  🗝️ of historical interest 🔥 recent
 
 ### [Medley Interlisp Wiki](https://github.com/Interlisp/medley/wiki)
 
 * 🔥[Medley Interlisp Project News](https://github.com/Interlisp/medley/wiki/Project-News) updated quarterly.
 * [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book). Add your name and interest.
 * 👀 Getting started documents 
-   * [Running Medley ](https://github.com/Interlisp/medley/wiki/Running-Interlisp-Medley:--Selecting-the-right-method)
+   * [Running Medley](https://github.com/Interlisp/medley/wiki/Running-Interlisp-Medley)
    * [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
    * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
    * [Orientation](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
