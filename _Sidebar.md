@@ -6,7 +6,7 @@
 
 [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
 * [Building](https://github.com/Interlisp/medley/wiki/Building-Medley-Interlisp)
-* [Running](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp)
+* [Running](https://github.com/Interlisp/medley/wiki/Running)
   * [Running on Mac](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Mac)
   * [Running on Win](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Windows10)
 * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
