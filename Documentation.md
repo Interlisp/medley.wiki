@@ -6,7 +6,7 @@ Annotations 👀 please review;  🗝️ of historical interest; 🔥 recent
 
 * 🔥[Project News](https://github.com/Interlisp/medley/wiki/Project-News) sent out at least quarterly.
 * 👀 Getting started documents 
-   * [Running Medley](https://github.com/Interlisp/medley/wiki/Running-Interlisp-Medley)
+   * [Running](https://github.com/Interlisp/medley/wiki/Running)
    * [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
    * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
    * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
