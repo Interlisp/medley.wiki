@@ -1,4 +1,9 @@
-_Note: still in preparation. Currently what is used is https://github.com/Interlisp/medley/blob/master/.github/workflows/buildDocker.yml_ 👀
+_Note: 👀  still in preparation. Currently we have
+[buildLoadup](https://github.com/Interlisp/medley/blob/master/.github/workflows/buildLoadup.yml) and
+[buildDocker](https://github.com/Interlisp/medley/blob/master/.github/workflows/buildDocker.yml)
+as manually invoked from [Interlisp/medley Actions](https://github.com/Interlisp/medley/actions)
+
+***
 
 ##### Table of Contents
 [Introduction](#introduction)  
