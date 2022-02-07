@@ -1,17 +1,19 @@
 This should have links to all available project documentation.
-The list is grouped by location (the location determines how to update it).
+The list is grouped by location (and update method).
+
 Annotations 👀 please review;  🗝️ of historical interest; 🔥 recent
 
 ### [Wiki](https://github.com/Interlisp/medley/wiki)
 
-* 🔥[Project News](https://github.com/Interlisp/medley/wiki/Project-News) sent out at least quarterly.
 * 👀 Getting started documents 
    * [Running](https://github.com/Interlisp/medley/wiki/Running)
-   * [Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
-   * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
+      * [Building](https://github.com/Interlisp/medley/wiki/Building)
+   * [Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
+   * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips)
    * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
 
-* [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book). Add your name and interest
+* 🔥[Project News](https://github.com/Interlisp/medley/wiki/Project-News) sent out at least quarterly.
+* [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book). Add your name and some things about you.
 * [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 * Other docs linked from the ➡️ right-hand sidebar.
 
@@ -25,7 +27,7 @@ Annotations 👀 please review;  🗝️ of historical interest; 🔥 recent
 
 Steve asks for review and suggestions.
 
-The website also has mainly older documents in PDF and HTML:
+The website also has (mainly older) documents in PDF and HTML:
 *  [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf) and [converted to HTML](https://interlisp.org/IRM.html) 
 * 🗝️ [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https://interlisp.org/Primer.html). 👀 Would be a good intro for the "Interlisp experience" if brought up to date.
 * 🗝️ [Xerox Common Lisp Implementation Notes](https://interlisp.org/docs/cl-impl-notes.pdf), Lyric 1987. 
@@ -59,20 +61,6 @@ Google Drive
   * [maiko](https://github.com/Interlisp/maiko/#readme) readme's.
 * The Interlisp TEdit sources for some of the PDF documents in the web site are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
 
-### Mailing lists
-
-* Two Google Groups/mailing lists with archives:
-  * [interlisp](https://groups.google.com/g/interlisp) and
-  * [lispcore](https://groups.google.com/g/lispcore).
-
-
-### Social media
-* [Twitter @interlisp8](https://twitter.com/interlisp8)
-
-
-### Slack workspace (starting out)
-* https://interlisp.slack.com
-
 ### Google Docs
  
 * 👀 [Interlisp History](https://docs.google.com/document/d/1znqCtOMNYP3sb1UVv1S3iYEZIcboL9-SwTSiym6Zym8/edit?usp=sharing) and [Interlisp Timeline](https://docs.google.com/document/d/1QXUMQ0OUttYYzWUvgdVcnkz5Gym_t1MDnMT8XZJe-NI/edit?usp=sharing) (should be merged)
@@ -88,4 +76,25 @@ Google Drive
 * [Larry Masinter, The Medley Interlisp Project: Status and Plans](https://youtu.be/x6-b_hazcyk)
     See [meetup RSVPs](https://www.meetup.com/LispNYC/events/vqhmbpybcqblb/)
 * [CCC talk What have we lost?](https://www.youtube.com/watch?v=7RNbIEJvjUA&t=841s)
+
+## Communication
+How to get in touch with us:
+
+### GitHub Issues and Discussions
+The preferred way to communicate problems.
+
+### Mailing lists
+
+* Two Google Groups/mailing lists with archives:
+  * [interlisp](https://groups.google.com/g/interlisp) and
+  * [lispcore](https://groups.google.com/g/lispcore).
+
+
+### Social media
+* [Twitter @interlisp8](https://twitter.com/interlisp8)
+
+
+### Slack workspace (starting out)
+* https://interlisp.slack.com
+
 
