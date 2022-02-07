@@ -3,15 +3,15 @@
 [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
 ***
-
-[Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
+Getting Started documents:
+* [Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
 * [Building](https://github.com/Interlisp/medley/wiki/Building)
 * [Running](https://github.com/Interlisp/medley/wiki/Running)
   * [Running on Mac](https://github.com/Interlisp/medley/wiki/Running-on-Mac)
   * [Running on Win](https://github.com/Interlisp/medley/wiki/Running-on-Win)
 * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
 * [Using](https://github.com/Interlisp/medley/wiki/Using)
-  * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips)
+* [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips)
 
 ***
 
