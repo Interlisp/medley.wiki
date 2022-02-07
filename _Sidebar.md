@@ -3,7 +3,7 @@
 [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 
 ***
-Getting Started [Documentation](../Documentation):
+Getting Started [Documentation](Documentation):
 * [Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
 * [Running](https://github.com/Interlisp/medley/wiki/Running)
 * [Building](https://github.com/Interlisp/medley/wiki/Building)
