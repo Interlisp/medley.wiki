@@ -5,20 +5,14 @@ Annotations 👀 please review;  🗝️ of historical interest; 🔥 recent
 
 ### [Wiki](https://github.com/Interlisp/medley/wiki)
 
-* 👀 Getting started documents 
-   * [Running](https://github.com/Interlisp/medley/wiki/Running)
-      * [Building](https://github.com/Interlisp/medley/wiki/Building)
-   * [Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
-   * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips)
-   * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
-
+* 👀 Getting started documents, linked from the ➡️ right-hand sidebar
 * 🔥[Project News](https://github.com/Interlisp/medley/wiki/Project-News) sent out at least quarterly.
 * [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book). Add your name and some things about you.
 * [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
-* Other docs linked from the ➡️ right-hand sidebar.
+* Other docs.
 
 ### Web site [https://interlisp.org](https://interlisp.org)
-* 🔥 [2021 Medley Interlisp Annual Report 15 Nov 21](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf), a summary of our accomplishments and activities so far.
+* 🔥 [2021 Medley Interlisp Annual Report 15 Nov 21](https://interlisp.org/docs/2021-Medley-Interlisp-Annual-Report.pdf), a summary of our progress.
 
 👀 The first three volumes of Interlisp books by Stephen H. Kaisler. Only volume 1 was previously published:
 * Volume 1: [INTERLISP The Language And Its Usage](https://interlisp.org/docs/1986-Interlisp-language-book-1.pdf) (1986)
@@ -29,9 +23,9 @@ Steve asks for review and suggestions.
 
 The website also has (mainly older) documents in PDF and HTML:
 *  [Interlisp Reference Manual (1993)](https://interlisp.org/docs/IRM.pdf) and [converted to HTML](https://interlisp.org/IRM.html) 
-* 🗝️ [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https://interlisp.org/Primer.html). 👀 Would be a good intro for the "Interlisp experience" if brought up to date.
+* 🗝️ [Medley for the Novice (1991)](https://interlisp.org/docs/Medley-Primer.pdf) and [converted to HTML](https://interlisp.org/Primer.html). 👀 this might be a good intro for the "Interlisp experience" if brought up to date.
 * 🗝️ [Xerox Common Lisp Implementation Notes](https://interlisp.org/docs/cl-impl-notes.pdf), Lyric 1987. 
-* 🗝️ [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf) and [converted to HTML](https://interlisp.org/SunUserGuide). 👀 Explains some parts of Medley not otherwise explained. 
+* 🗝️ [Sun User's Guide (1991)](https://interlisp.org/docs/SunUserGuide.pdf) and [converted to HTML](https://interlisp.org/SunUserGuide). 👀 May have introductory material about configuration. 
 * [Medley 1.0 Release Notes (1988)](https://interlisp.org/docs/Medley1.0ReleaseNotes.pdf)
 
 To change the website, update [the Interlisp GitHub Pages repo](https://github.com/interlisp/interlisp.github.io).
@@ -58,8 +52,8 @@ Google Drive
  
 * README files in the GitHub Interlisp repositories 
   * [medley](https://github.com/Interlisp/medley/#readme) and 
-  * [maiko](https://github.com/Interlisp/maiko/#readme) readme's.
-* The Interlisp TEdit sources for some of the PDF documents in the web site are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
+  * [maiko](https://github.com/Interlisp/maiko/#readme) READMEs.
+* The TEdit sources for some of the PDF documents in the web site are in the [medley repo 'docs' directory](https://github.com/interlisp/medley/blob/master/docs).
 
 ### Google Docs
  
@@ -97,4 +91,7 @@ The preferred way to communicate problems.
 ### Slack workspace (starting out)
 * https://interlisp.slack.com
 
+### Libera chat
+* IRC Channel #interlisp
+* additionally, discussions on #lisp #commonlisp #lispcafe
 
