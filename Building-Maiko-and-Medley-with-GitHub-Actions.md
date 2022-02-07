@@ -1,8 +1,4 @@
-_Note: still in preparation.
-
-Currently what is used is https://github.com/Interlisp/medley/blob/master/.github/workflows/buildDocker.yml
-
-This document needs updating 👀 _
+_Note: still in preparation. Currently what is used is https://github.com/Interlisp/medley/blob/master/.github/workflows/buildDocker.yml_ 👀
 
 ##### Table of Contents
 [Introduction](#introduction)  
