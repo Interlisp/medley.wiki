@@ -4,14 +4,14 @@
 
 ***
 
-[Medley Interlisp Introduction](https://github.com/Interlisp/medley/wiki/Medley-Interlisp-Introduction)
-* [Building](https://github.com/Interlisp/medley/wiki/Building-Medley-Interlisp)
+[Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
+* [Building](https://github.com/Interlisp/medley/wiki/Building)
 * [Running](https://github.com/Interlisp/medley/wiki/Running)
-  * [Running on Mac](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Mac)
-  * [Running on Win](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Windows10)
+  * [Running on Mac](https://github.com/Interlisp/medley/wiki/Running-on-Mac)
+  * [Running on Win](https://github.com/Interlisp/medley/wiki/Running-on-Win)
 * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
-* [Using](https://github.com/Interlisp/medley/wiki/Using-Medley-Interlisp)
-  * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips-for-Beginners)
+* [Using](https://github.com/Interlisp/medley/wiki/Using)
+  * [Tips for Beginners](https://github.com/Interlisp/medley/wiki/Tips)
 
 ***
 
@@ -21,4 +21,4 @@
 
 Experiments:
 * [Build Maiko and Medley with GitHub Actions](https://github.com/Interlisp/medley/wiki/Building-Maiko-and-Medley-with-GitHub-Actions)
-* [Running with Docker](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-with-Docker)
+* [Running with Docker](https://github.com/Interlisp/medley/wiki/Running-with-Docker)
