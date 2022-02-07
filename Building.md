@@ -12,7 +12,7 @@ virtual machine [maiko](https://github.com/interlisp/maiko).
 The remainder of the system is OS / architecture-independent and can be found in
 the [medley](https://github.com/interlisp/medley) repository.
 
-You can now load Medley Interlisp from a [release](https://github.com/interlisp/medley/releases)
+You can now download Medley Interlisp from a [release](https://github.com/interlisp/medley/releases)
 without building anything; see [medley README](https://github.com/interlisp/medley/#readme)
 
 See [The Maiko README](https://github.com/Interlisp/maiko/#readme) for build instructions
