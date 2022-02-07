@@ -6,7 +6,7 @@ The Medley development environment is very different from the file-based model u
 
 The majority of the system is written in Lisp and rides on a portable virtual machine written in portable C. The system uses an X11 window to display the bitmap in which the Lisp code manages. The system is very portable and has been ported to Linux, Macintosh, and other systems.
 
-The purpose of this Wiki is to provide access to this system to someone who is already familiar with current Common Lisp development environments in as brief a form as possible.
+The purpose of this Introduction is to provide access to this system to someone who is already familiar with current Common Lisp development environments in as brief a form as possible.
 
 ## Architecture
 
