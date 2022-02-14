@@ -4,6 +4,12 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 14 Feb 2022
+Happy Valentine's day
+* New GitHub actions -- how does it work? 
+* LispUsers review 
+* idea: 15 minute demos of Medley features (for later scripting and re-recording)
+
 ### Agenda 7 Feb 2022
 * [Documentation](https://github.com/Interlisp/medley/wiki/Documentation) (link from [Interlisp.org](https://Interlisp.org)).
 * Moving obsolete / broken / unfixible files out of medley repo
