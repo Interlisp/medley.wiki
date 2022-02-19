@@ -4,6 +4,14 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 21 Feb 2022
+* News round table:
+  * online features
+  * GITFNS handling file moves
+  * SPN and spreading the news
+  * Branding and sponsors
+* [Demo a feature](https://github.com/Interlisp/medley/issues/4): pick a feature, an issue, a LispUsers or Library and think about how to demo it. We'll take 15 minutes max to go through a demo of it.
+
 ### Agenda 14 Feb 2022
 Happy Valentine's day
 * New GitHub actions -- how does it work? 
