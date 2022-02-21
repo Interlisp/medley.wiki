@@ -5,12 +5,14 @@ please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
 ### Agenda 21 Feb 2022
-* News round table:
-  * online features
+* News (round table):
+  * online (open issues)
   * GITFNS handling file moves
   * SPN and spreading the news
   * Branding and sponsors
-* [Demo a feature](https://github.com/Interlisp/medley/issues/4): pick a feature, an issue, a LispUsers or Library and think about how to demo it. We'll take 15 minutes max to go through a demo of it.
+* [Pick an issue](https://github.com/Interlisp/medley/issues/4): using "pick-issue" we will pick an issue and work on it together.
+If we can close the issue in 20 minutes, fine, but otherwise we will just write up what we learned.
+(later I'll extend pick-issue to pick Lispusers packages too).
 
 ### Agenda 14 Feb 2022
 Happy Valentine's day
