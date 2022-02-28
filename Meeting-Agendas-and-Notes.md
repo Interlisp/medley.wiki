@@ -6,8 +6,8 @@ please add any agenda issues and other items you would like to discuss.
 ### Agenda 28 Feb 2022
 * Issue [#707](https://github.com/Interlisp/medley/issues/707) online (what changes are needed before we announce?)
    * Issue [#680](https://github.com/Interlisp/medley/issues/680) Branding (Medley vs. Interlisp vs. Medley Interlisp)
-* GitFns new version and call for review
-* LispUsers cleanup (Issue [#7](https://github.com/Interlisp/medley/issues/7)
+* [PR #706 rmk22](https://github.com/Interlisp/medley/pull/706) GitFns new version and call for review
+* LispUsers cleanup (Issue [#7](https://github.com/Interlisp/medley/issues/7))
 * SPN announcement https://www.softwarepreservationnetwork.org/interlisp/
 * using keysyms vs. key numbers
 
