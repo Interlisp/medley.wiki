@@ -6,7 +6,8 @@ please add any agenda issues and other items you would like to discuss.
 
 ### Agenda 7 March 2022
 * Issue review for release announcement
-   Let's go through open issues labeled 'online' 
+   Let's quickly go through open [issues labeled 'online'](https://github.com/Interlisp/medley/issues?q=is%3Aopen+is%3Aissue+label%3Aonline) 
+   for a status update
 * GITFNS
 * Lispusers cleanup
 ...
