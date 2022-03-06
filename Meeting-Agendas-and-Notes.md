@@ -3,6 +3,15 @@ Zoom ID: 408 332 4290
 
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
+
+### Agenda 7 March 2022
+* Issue review for release announcement
+   Let's go through open issues labeled 'online' 
+* GITFNS
+* Lispusers cleanup
+...
+
+
 ### Agenda 28 Feb 2022
 * Issue [#707](https://github.com/Interlisp/medley/issues/707) online (what changes are needed before we announce?)
    * Issue [#680](https://github.com/Interlisp/medley/issues/680) Branding (Medley vs. Interlisp vs. Medley Interlisp)
