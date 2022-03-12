@@ -1,9 +1,7 @@
-[Documentation](../Documentation)
-[Project News](../Project-News)
-[Meeting Agendas and Notes](../Meeting-Agendas-and-Notes)
-
-***
-[Documentation](../Documentation)
+[All Documentation](Documentation)
+* [Meeting Agendas and Notes](Meeting-Agendas-and-Notes)
+* [Project News](Project-News)
+ 
 * [Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
 * [Running](https://github.com/Interlisp/medley/wiki/Running)
 * [Building](https://github.com/Interlisp/medley/wiki/Building)
