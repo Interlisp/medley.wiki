@@ -1,6 +1,6 @@
-[Documentation]https://github.com/Interlisp/medley/wiki/Documentation)
-[Project News](https://github.com/Interlisp/medley/wiki/Project-News)
-[Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
+[Documentation](../Documentation)
+[Project News](../Project-News)
+[Meeting Agendas and Notes](../Meeting-Agendas-and-Notes)
 
 ***
 Getting Started [Documentation](Documentation):
