@@ -6,7 +6,7 @@ please add any agenda issues and other items you would like to discuss.
 
 ### Agenda 14 March 2022
 
-Let's go through [Documentation] as well as [open 'Documentation' issues](https://github.com/Interlisp/medley/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) and prioritize. 
+Let's go through [Documentation](https://github.com/Interlisp/medley/wiki/Documentation) as well as [open 'Documentation' issues](https://github.com/Interlisp/medley/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) and prioritize. 
 
 ### Agenda 7 March 2022
 * Issue review for release announcement
