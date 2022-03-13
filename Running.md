@@ -6,7 +6,7 @@ There are several different ways of running Medley Interlisp:
 
 ## Interlisp Online
 
-For the minimum amount of setup, the online version is a good starting place. [Interlisp Online](https://online.interlisp.org) provides access to a version of Medley running in the cloud.  All that is needed to get started is to create an account - simply an email address and password.  Once an account has been created you can log in and start a Medley Interlisp session.
+For the minimum amount of setup, the online version is a good starting place. [Interlisp Online](https://online.interlisp.org) provides access to a version of Medley running in the cloud.  All that is needed to get started is a (updated) browser and a mouse. You can log in as a guest or -- if you want to save files or sessions -- create an account. 
 
 Sessions are preserved for an indefinite time (we haven't worked out for how long -- after 30 days of inactivity?). But it should be good for experimenting and introducing yourself to the environment.  Anything you create in the online environment should be treated as transient.  If you're interested in developing and experimenting with Lisp programs then you will want to investigate other options.  But, for a first foray, this is a good starting place. The [Interlisp/online](https://github.com/Interlisp/online#readme) repository may have more details.
 
@@ -20,6 +20,6 @@ Medley in Docker has a copy of the Medley system within the Docker container.  W
 
 ## Running in WSL2 (Windows)
 
-The final option, running in WSL2, requires installing both Maiko, the underlying engine, and Medley.  This option requires some familiarity with Linux and running Linux within Microsoft's WSL environment.  In addition, if you aren't running Windows 11, you may need to install an X11 server within your Windows environment: two free servers that are known to work are [Cygwin/X](https://x.cygwin.com) and [XMing](http://www.straightrunning.com/XmingNotes/) (the 6.9 release is old but usable).
+For users of Windows 10 or 11 (pro), running in WSL2 is a good choice. This requires installing both Maiko, the underlying engine, and Medley.  This option requires some familiarity with Linux and running Linux within Microsoft's WSL environment.  In addition, if you aren't running Windows 11, you may need to install an X11 server within your Windows environment: two free servers that are known to work are [Cygwin/X](https://x.cygwin.com) and [XMing](http://www.straightrunning.com/XmingNotes/) (the 6.9 release is old but usable).
 
-The instructions for installing Maiko and Medley can be found at [Running on Win](https://github.com/Interlisp/medley/wiki/Running-Medley-Interlisp-on-Windows10).
+The instructions for installing Maiko and Medley can be found at [Running on Win](https://github.com/Interlisp/medley/wiki/Running-on-Win).
