@@ -18,8 +18,8 @@ When the system first comes up you will notice a window labeled "Exec (XCL)". Th
 The system comes with four versions of "Exec":
 * `Interlisp`:  Package: *Interlisp*, Readtable: a hybrid, case sensitive environment. Most Interlisp functions are all caps, so use of the SHIFT LOCK is recommended.
 * `Old Interlisp`: The same *Interlisp* package, but an older readtable (where ":" isn't a package delimiter)
-* `Common Lisp`: Package: *????* (need to check)
-* `XCL`: (eXtended Common Lisp)Common Lisp with a number of Xerox enhancements
+* `Common Lisp`: Package: *USER* (need to check)
+* `XCL`: (eXtended Common Lisp) Common Lisp with a number of extensions.
 
 Even though each of the possible Exec's gives a default environment, all of the various Lisp functions and variables are interchangeably available from any of the Exec windows via package specifications.  For example, an Interlisp function names `ABC` may be run from Common Lisp via `(IL:ABC ...)`. Likewise, a Common Lisp function `DEF` may be executed from Interlisp via `(CL:DEF ...)`.
 
@@ -27,8 +27,8 @@ Even though each of the possible Exec's gives a default environment, all of the 
 
 The Medley system includes a virtual machine (VM) that runs the Lisp programs.
 Medley can run Lisp code interpreted or compiled into the byte-code for the
-Medley VM.  This is a bit similar to the Java Virtual Machine or the .NET CLR but
-much more similar to the Smalltalk or Squeak environment.
+Medley VM.  This is a bit similar to the Java Virtual Machine or the .NET CLR
+or Smalltalk.
 
 In traditional systems, a developer edits source code files and then
 compiles those files into something the machine can execute --- be it
@@ -39,7 +39,7 @@ When Medley is started up, you are in the development and runtime
 environment.  All of your development is done here and all of your
 programs are run here.  You are essentially editing runnable programs
 in memory.  When you exit the system, Medley creates a backup of this
-memory onto what is called a SYSOUT image.  When the system is started
+memory onto what is called a SYSOUT (or `lisp.virtualmem`).  When the system is started
 up again, this image is read into memory and the system picks up right
 where it left off.  This is what is called an image-based development
 environment.
