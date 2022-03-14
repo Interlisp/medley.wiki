@@ -1,6 +1,13 @@
 This page is for project news. Periodic updates of news since the (11/15/21) [Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY).
 
-## 1/2022 (draft in progress)
+## 3/2022
+
+* Interlisp Online new version!
+* Joined SPN as an implementation sponsor
+* Exemption granted by California FTB
+* New user documentation
+
+## 1/2022
 Merry Christmas and Happy New Year
 
 * Steve's [Medley Interlisp: The Interactive Environment](https://interlisp.org/docs/20211225-interlisp-book-2.pdf) reformated for easier online reading.
