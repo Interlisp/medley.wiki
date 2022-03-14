@@ -1,6 +1,6 @@
 This page is for project news. Periodic updates of news since the (11/15/21) [Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY).
 
-## 3/2022
+## 3/2022 Draft
 
 * Interlisp Online new version!
 * Joined SPN as an implementation sponsor
