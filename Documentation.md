@@ -6,7 +6,7 @@ Annotations 👀 please review;  🗝️ of historical interest; 🔥 recent
 ### [Wiki](https://github.com/Interlisp/medley/wiki)
 
 * 👀 Getting started documents, linked from the ➡️ right-hand sidebar
-* 🔥[Project News](https://github.com/Interlisp/medley/wiki/Project-News) sent out at least quarterly.
+* 🔥[Project News](https://github.com/Interlisp/medley/wiki/Project-News) updated periodically.
 * [Guest Book](https://github.com/Interlisp/medley/wiki/Guest-Book). Add your name and some things about you.
 * [Meeting Agendas and Notes](https://github.com/Interlisp/medley/wiki/Meeting-Agendas-and-Notes)
 * Other docs.
