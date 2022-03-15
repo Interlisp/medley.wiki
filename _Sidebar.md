@@ -6,6 +6,7 @@
 * [Introduction](https://github.com/Interlisp/medley/wiki/Introduction)
 * [Running](https://github.com/Interlisp/medley/wiki/Running)
    * [Running on win](https://github.com/Interlisp/medley/wiki/Running-on-Win)
+   * [Running with Docker](https://github.com/Interlisp/medley/wiki/Running-with-Docker)
 * [Building](https://github.com/Interlisp/medley/wiki/Building)
 * [Orientation](https://github.com/Interlisp/medley/wiki/Orientation)
 * [Using](https://github.com/Interlisp/medley/wiki/Using)
