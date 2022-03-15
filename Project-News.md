@@ -1,11 +1,11 @@
 This page is for project news. Periodic updates of news since the (11/15/21) [Annual Report](https://docs.google.com/document/d/1cGBDNMO5yt6ymi7YiCcf6uNn6RBe5PVS7mW4kFnlzNY).
 
-## 3/2022 Draft
+## 3/2022
 
-* Interlisp Online new version!
-* Joined SPN as an implementation sponsor
-* Exemption granted by California FTB
-* New user documentation
+* [Interlisp Online](https://online.interlisp.org) new version! Many new/improved features. From any (recent) browser. Medley is running "in the cloud" and you connect to it (and your account) over the web.  
+* Medley [Documentation](https://github.com/Interlisp/medley/wiki/Documentation). We've been updating the online documentation at least for getting started -- instructions on Running in various contexts and Building and Using. Trying to sort out the documentation we have.
+* Interlisp.Org has been approved as California tax-exempt, by Franchise Tax Board and the California AG, State Charity Registration Number: CT0278267
+* We have joined (as an "implementation sponsor") the [Software Preservation Network](https://www.softwarepreservationnetwork.org). See [Interlisp and SPN](https://www.softwarepreservationnetwork.org/Interlisp/) for more details.
 
 ## 1/2022
 Merry Christmas and Happy New Year
