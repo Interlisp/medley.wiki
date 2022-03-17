@@ -6,7 +6,7 @@ This page is for project news. Periodic updates of news since the (11/15/21) [An
 * Medley [Documentation](https://github.com/Interlisp/medley/wiki/Documentation). We've been updating the online documentation at least for getting started -- instructions on Running in various contexts and Building and Using.
 * Interlisp.Org has been approved as tax-exempt by California Franchise Tax Board and the California AG, [State Charity Registration Number: CT0278267](https://rct.doj.ca.gov/Verification/Web/Search.aspx?facility=Y)
 * We have joined (as an "implementation sponsor") the [Software Preservation Network](https://www.softwarepreservationnetwork.org). See [Interlisp and SPN](https://www.softwarepreservationnetwork.org/Interlisp/) for more details.
-* Many updates to Medley features and files; most releases have a 'What's Changed' section or URL.
+* Many updates to Medley features and files; most [releases](https://github.com/Interlisp/medley/releases) have a 'What's Changed' section or URL.
 
 ## 1/2022
 Merry Christmas and Happy New Year
