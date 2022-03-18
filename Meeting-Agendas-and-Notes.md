@@ -4,6 +4,10 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 21 March 2022
+Larry's out this week, but there was sentiment to meet anyway, so click the Edit button and edit this page to add your agenda items.
+
+
 ### Agenda 14 March 2022
 
 Let's go through [Documentation](https://github.com/Interlisp/medley/wiki/Documentation) as well as [open 'Documentation' issues](https://github.com/Interlisp/medley/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) and prioritize. 
