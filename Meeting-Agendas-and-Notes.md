@@ -4,6 +4,9 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 28 March 2022
+Review announcements and reactions. Time for broader announcements finally.
+
 ### Agenda 21 March 2022
 Larry's out this week, but there was sentiment to meet anyway, so click the Edit button and edit this page to add your agenda items.
 
