@@ -4,6 +4,11 @@ Zoom ID: 408 332 4290
 please add any agenda issues and other items you would like to discuss.
 [Meeting recordings](https://drive.google.com/drive/folders/1tn7gSwCukJbdUYQfpL7NSQrdM67dwJt8?usp=sharing) contact @masinter for access.
 
+### Agenda 11 April 2022
+* notices to other organizations (S Kaisler)
+* Web site organization (W.Marci? B.Stumbo)
+* round table
+
 ### Agenda 28 March 2022
 Review announcements and reactions. Time for broader announcements finally.
 
