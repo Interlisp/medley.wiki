@@ -7,7 +7,7 @@ please add any agenda issues and other items you would like to discuss.
 ### Agenda 2 May 2022
 
 * Round-table (let's try starting with this)
-* [Resources for Community] -- walkthrough
+* [Open Source for Historical and Cultural communities](https://www.lyrasis.org/programs/Documents/ITAV_Interactive_Guidebook.pdf) -- walkthrough this and other [Educopia community resources](https://github.com/Interlisp/medley/wiki/Educopia-Community-Resources)
 
 ### Agenda 11 April 2022
 * notices to other organizations (S Kaisler)
