@@ -27,5 +27,5 @@
 * Author of some Lispusers packages, including POSTSCRIPT and INSPECTCODE-TEDIT.
 * Attended the LOOPS training "July 11-15, 1893" (Yes, that's what the course materials say! :wink:)
 * I still have all(?) of my Interlisp files, and some LISP.SYSOUT and lisp.virtualmem files  
-(Would these run with current Maiko interpreter?)
+(Would these run with current Maiko virtual machine implementation?)
 
