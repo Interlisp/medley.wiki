@@ -21,3 +21,11 @@
 * User of LISPF4 (an Interlisp clone) since 1980; ported LISPF4 from Fortran to C
 * Deep love of the Lisp-family of languages; desire to keep Interlisp alive
 
+### @MattHeffron (Matt Heffron)
+* Recently retired and am excited to find that Interlisp is still alive.
+* Used Interlisp on 1108, 1186, and HP-9000 in 1980-90's to develop Expert System products SpinPro™ and PepPro™ for Beckman Instruments, Inc.
+* Author of some Lispusers packages, including POSTSCRIPT and INSPECTCODE-TEDIT.
+* Attended the LOOPS training "July 11-15, 1893" (Yes, that's what the course materials say! :wink:)
+* I still have all(?) of my Interlisp files, and some LISP.SYSOUT and lisp.virtualmem files  
+(Would these run with current Maiko interpreter?)
+
