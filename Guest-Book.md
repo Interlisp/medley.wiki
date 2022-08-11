@@ -29,3 +29,8 @@
 * I still have all(?) of my Interlisp files, and some LISP.SYSOUT and lisp.virtualmem files  
 (Would these run with current Maiko virtual machine implementation?)
 
+### @zbraiterman (Zoe Braiterman)
+* Consultant / Researcher who has gotten a chance to participate in some 2022 Interlisp working group calls.
+* Using Interlisp for learning, teaching and content development.
+* Assistant Organizer of LispNYC.
+
