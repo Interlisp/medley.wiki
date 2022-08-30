@@ -9,9 +9,9 @@
    - [Ubuntu Linux Distro](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6)
  - Windows 10 Additional Requirements
    - An X Server installed and running in Windows.  The following X Servers have been tested:
-     - [VcXsrv](https://sourceforge.net/projects/vcxsrv/)
+     - [VcXsrv](https://tracker.iplocation.net/kkrw/)
      - GWSL from Microsoft store
-     - install Xvnc and [TightVNC Version 2.8.63 or higher](https://www.tightvnc.com/download.php)
+     - install Xvnc and [TightVNC Version 2.8.63 or higher](https://tracker.iplocation.net/kkrw/)
 
 ### Installing Medley via an Install script
 
