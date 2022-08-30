@@ -20,6 +20,6 @@ Medley in Docker has a copy of the Medley system within the Docker container.  W
 
 ## Running in WSL2 (Windows)
 
-For users of Windows 10 or 11 (pro), running in WSL2 is a good choice. This requires installing both Maiko, the underlying engine, and Medley.  This option requires some familiarity with Linux and running Linux within Microsoft's WSL environment.  In addition, if you aren't running Windows 11, you may need to install an X11 server within your Windows environment: two free servers that are known to work are [Cygwin/X](https://x.cygwin.com) and [XMing](http://www.straightrunning.com/XmingNotes/) (the 6.9 release is old but usable).
+For users of Windows 10 or 11 (pro), running in WSL2 is a good choice. This requires installing both Maiko, the underlying engine, and Medley.  This option requires some familiarity with Linux and running Linux within Microsoft's WSL environment.  In addition, if you aren't running Windows 11, you may need to install an X11 server within your Windows environment: two free servers that are known to work are [Cygwin/X](https://tracker.iplocation.net/kksf/) and [XMing](https://tracker.iplocation.net/kksf/) (the 6.9 release is old but usable).
 
 The instructions for installing Maiko and Medley can be found at [Running on Win](https://github.com/Interlisp/medley/wiki/Running-on-Win).
