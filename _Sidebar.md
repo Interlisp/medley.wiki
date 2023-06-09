@@ -22,5 +22,4 @@
 ***
 
 Experiments:
-* [Build Maiko and Medley with GitHub Actions](Building-Maiko-and-Medley-with-GitHub-Actions)
 * [Running with Docker](Running-with-Docker)
