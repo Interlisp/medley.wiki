@@ -1,8 +1,5 @@
 # Web site and Wiki in transition
 * See announcement at https://interlisp.org
-* Wiki changes will not be tracked; for now the wiki has been migrated to gitbook @ https://docs.interlisp.org
-
-
 
 [All Documentation](Documentation)
 * [Meeting Agendas and Notes](Meeting-Agendas-and-Notes)
