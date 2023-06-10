@@ -1,6 +1,6 @@
 ## Welcome to the Medley Interlisp Wiki!
 
-# Migrated to the [Interlisp](https://interlisp.org/) home page.
+# Migrated to the [Interlisp](https://interlisp.org/) web site.
 
 
 
