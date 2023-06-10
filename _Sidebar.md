@@ -3,7 +3,7 @@
 
 [All Documentation](Documentation)
 * [Meeting Agendas and Notes](Meeting-Agendas-and-Notes)
-* [Project News](Project-News)
+
 ***
 ### Getting started:
 * [Introduction](Introduction)
