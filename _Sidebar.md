@@ -8,8 +8,6 @@
 ### Getting started:
 * [Introduction](Introduction)
 * [Running](Running)
-   * [Running on win](Running-on-Win)
-   * [Running with Docker](Running-with-Docker)
 * [Orientation](Orientation)
 * [Using](Using)
 * [Tips for Beginners](Tips)
