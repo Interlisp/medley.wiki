@@ -10,7 +10,6 @@
 * [Running](Running)
    * [Running on win](Running-on-Win)
    * [Running with Docker](Running-with-Docker)
-* [Building](Building)
 * [Orientation](Orientation)
 * [Using](Using)
 * [Tips for Beginners](Tips)
