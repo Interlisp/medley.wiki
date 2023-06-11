@@ -7,7 +7,6 @@
 ***
 ### Getting started:
 * [Introduction](Introduction)
-* [Running](Running)
 * [Orientation](Orientation)
 * [Using](Using)
 * [Tips for Beginners](Tips)
